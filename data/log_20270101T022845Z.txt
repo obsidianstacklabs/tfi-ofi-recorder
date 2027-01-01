@@ -1,0 +1,1013 @@
+2027-01-01 02:28:46,421 INFO alignment tolerance 100 ms (0.1667% of the 60 s window)
+2027-01-01 02:28:46,422 INFO writing data/btc_tfi_ofi_20270101T022845Z.csv every 60 s (top 5 levels, OFI warm-up 5 s) for BTCUSDT; backfill gaps <= 3000 trades, larger -> data/gaps_20270101T022845Z.csv
+2027-01-01 02:28:46,830 INFO [depth] connected (#1)
+2027-01-01 02:28:46,834 INFO [trades] connected (#1)
+2027-01-01 02:28:47,555 INFO order book synchronized at update 3715899437 (OFI valid after 5 s warm-up)
+2027-01-01 02:29:02,001 INFO first (partial) window skipped; full windows from 2027-01-01T02:29:00.000Z
+2027-01-01 02:30:02,000 WARNING ALIGNMENT 2027-01-01T02:30:00.000Z: OFI as of 2027-01-01T02:29:59.812Z is -188 ms from the TFI window end (limit 100 ms)
+2027-01-01 02:30:02,001 INFO 02:30:00 TFI=-0.9496  OFI=-0.2084  mid=49225.71   PARTIAL [not aligned]
+2027-01-01 02:31:02,000 WARNING ALIGNMENT 2027-01-01T02:31:00.000Z: OFI as of 2027-01-01T02:30:59.817Z is -183 ms from the TFI window end (limit 100 ms)
+2027-01-01 02:31:02,000 INFO 02:31:00 TFI=0.5130   OFI=-0.7804  mid=49236.10   PARTIAL [not aligned]
+2027-01-01 02:32:02,000 INFO 02:32:00 TFI=-0.3294  OFI=-0.6651  mid=49236.76  
+2027-01-01 02:33:02,000 WARNING ALIGNMENT 2027-01-01T02:33:00.000Z: OFI as of 2027-01-01T02:32:59.813Z is -187 ms from the TFI window end (limit 100 ms)
+2027-01-01 02:33:02,000 INFO 02:33:00 TFI=-0.3550  OFI=0.8036   mid=49230.08   PARTIAL [not aligned]
+2027-01-01 02:33:43,052 WARNING [trades] connection #1 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 02:33:44,434 INFO [trades] connected (#2)
+2027-01-01 02:33:45,227 WARNING trade stream: 9 aggTrade(s) missing (ids 34771754..34771762)
+2027-01-01 02:33:45,700 INFO backfilled 9 missing trade(s) (ids 34771754..34771762) from REST
+2027-01-01 02:34:02,000 INFO 02:34:00 TFI=-0.4054  OFI=-0.3514  mid=49221.38  
+2027-01-01 02:35:02,001 INFO 02:35:00 TFI=0.3338   OFI=-0.6454  mid=49237.39  
+2027-01-01 02:36:02,000 INFO 02:36:00 TFI=0.9184   OFI=-0.2353  mid=49266.21  
+2027-01-01 02:37:02,001 WARNING ALIGNMENT 2027-01-01T02:37:00.000Z: OFI as of 2027-01-01T02:36:59.814Z is -186 ms from the TFI window end (limit 100 ms)
+2027-01-01 02:37:02,001 INFO 02:37:00 TFI=-0.0850  OFI=-0.1515  mid=49306.87   PARTIAL [not aligned]
+2027-01-01 02:38:02,001 INFO 02:38:00 TFI=-0.2743  OFI=-0.1831  mid=49258.82  
+2027-01-01 02:39:02,000 WARNING ALIGNMENT 2027-01-01T02:39:00.000Z: OFI as of 2027-01-01T02:38:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 02:39:02,000 INFO 02:39:00 TFI=-0.1025  OFI=-0.4720  mid=49269.69   PARTIAL [not aligned]
+2027-01-01 02:40:02,000 INFO 02:40:00 TFI=0.0034   OFI=-0.5990  mid=49279.93  
+2027-01-01 02:41:02,000 INFO 02:41:00 TFI=-0.1181  OFI=-0.1633  mid=49286.99  
+2027-01-01 02:41:21,797 WARNING [trades] connection #2 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 02:41:23,225 INFO [trades] connected (#3)
+2027-01-01 02:42:02,000 INFO 02:42:00 TFI=-0.8399  OFI=0.6537   mid=49279.19  
+2027-01-01 02:42:24,973 WARNING [trades] connection #3 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 02:42:26,166 INFO [trades] connected (#4)
+2027-01-01 02:42:40,301 WARNING trade stream: 2 aggTrade(s) missing (ids 34772415..34772416)
+2027-01-01 02:42:40,772 INFO backfilled 2 missing trade(s) (ids 34772415..34772416) from REST
+2027-01-01 02:43:02,001 INFO 02:43:00 TFI=-0.7982  OFI=-0.1839  mid=49282.58  
+2027-01-01 02:43:24,160 WARNING [trades] connection #4 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 02:43:25,524 INFO [trades] connected (#5)
+2027-01-01 02:43:33,694 WARNING trade stream: 4 aggTrade(s) missing (ids 34772430..34772433)
+2027-01-01 02:43:34,085 INFO backfilled 4 missing trade(s) (ids 34772430..34772433) from REST
+2027-01-01 02:44:02,001 INFO 02:44:00 TFI=-0.2418  OFI=-0.2052  mid=49289.19  
+2027-01-01 02:45:02,000 WARNING ALIGNMENT 2027-01-01T02:45:00.000Z: OFI as of 2027-01-01T02:44:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 02:45:02,000 INFO 02:45:00 TFI=-0.3049  OFI=-0.2210  mid=49287.82   PARTIAL [not aligned]
+2027-01-01 02:46:02,000 INFO 02:46:00 TFI=0.0223   OFI=-0.1437  mid=49270.74  
+2027-01-01 02:47:02,001 INFO 02:47:00 TFI=0.8925   OFI=-0.9370  mid=49256.65  
+2027-01-01 02:48:02,000 WARNING ALIGNMENT 2027-01-01T02:48:00.000Z: OFI as of 2027-01-01T02:47:59.808Z is -192 ms from the TFI window end (limit 100 ms)
+2027-01-01 02:48:02,001 INFO 02:48:00 TFI=-0.6204  OFI=-0.3716  mid=49259.15   PARTIAL [not aligned]
+2027-01-01 02:48:45,558 WARNING [trades] connection #5 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 02:48:46,930 INFO [trades] connected (#6)
+2027-01-01 02:48:47,891 WARNING trade stream: 10 aggTrade(s) missing (ids 34772594..34772603)
+2027-01-01 02:48:48,327 INFO backfilled 10 missing trade(s) (ids 34772594..34772603) from REST
+2027-01-01 02:49:02,001 INFO 02:49:00 TFI=0.9545   OFI=0.5398   mid=49272.32  
+2027-01-01 02:50:02,001 WARNING ALIGNMENT 2027-01-01T02:50:00.000Z: OFI as of 2027-01-01T02:49:59.808Z is -192 ms from the TFI window end (limit 100 ms)
+2027-01-01 02:50:02,001 INFO 02:50:00 TFI=-0.0788  OFI=0.6692   mid=49317.55   PARTIAL [not aligned]
+2027-01-01 02:51:02,001 WARNING ALIGNMENT 2027-01-01T02:51:00.000Z: OFI as of 2027-01-01T02:50:59.608Z is -392 ms from the TFI window end (limit 100 ms)
+2027-01-01 02:51:02,001 INFO 02:51:00 TFI=0.6625   OFI=0.4941   mid=49294.04   PARTIAL [not aligned]
+2027-01-01 02:52:02,001 WARNING ALIGNMENT 2027-01-01T02:52:00.000Z: OFI as of 2027-01-01T02:51:59.810Z is -190 ms from the TFI window end (limit 100 ms)
+2027-01-01 02:52:02,001 INFO 02:52:00 TFI=0.6217   OFI=0.2885   mid=49297.87   PARTIAL [not aligned]
+2027-01-01 02:52:39,920 WARNING [trades] connection #6 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 02:52:41,368 INFO [trades] connected (#7)
+2027-01-01 02:53:02,000 INFO 02:53:00 TFI=-0.9366  OFI=0.0025   mid=49286.67  
+2027-01-01 02:53:55,839 WARNING [trades] connection #7 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 02:53:57,279 INFO [trades] connected (#8)
+2027-01-01 02:54:05,812 INFO 02:54:00 TFI=0.9477   OFI=0.8755   mid=49305.63  
+2027-01-01 02:55:02,000 INFO 02:55:00 TFI=-0.6763  OFI=-0.0323  mid=49319.76  
+2027-01-01 02:55:47,933 WARNING [trades] connection #8 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 02:55:49,401 INFO [trades] connected (#9)
+2027-01-01 02:56:02,000 INFO 02:56:00 TFI=-0.3333  OFI=0.9855   mid=49319.96  
+2027-01-01 02:56:56,636 WARNING [trades] connection #9 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 02:56:58,171 INFO [trades] connected (#10)
+2027-01-01 02:57:17,047 INFO 02:57:00 TFI=-1.0000  OFI=0.9548   mid=49311.06   PARTIAL [trades incomplete]
+2027-01-01 02:57:55,373 WARNING [trades] connection #10 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 02:57:56,800 INFO [trades] connected (#11)
+2027-01-01 02:57:56,925 WARNING trade stream: 3 aggTrade(s) missing (ids 34772824..34772826)
+2027-01-01 02:57:57,370 INFO backfilled 3 missing trade(s) (ids 34772824..34772826) from REST
+2027-01-01 02:58:02,001 INFO 02:58:00 TFI=1.0000   OFI=-0.6657  mid=49320.32  
+2027-01-01 02:59:02,000 WARNING ALIGNMENT 2027-01-01T02:59:00.000Z: OFI as of 2027-01-01T02:58:59.817Z is -183 ms from the TFI window end (limit 100 ms)
+2027-01-01 02:59:02,000 INFO 02:59:00 TFI=-0.2874  OFI=-0.2090  mid=49325.82   PARTIAL [not aligned]
+2027-01-01 03:00:02,002 WARNING ALIGNMENT 2027-01-01T03:00:00.000Z: OFI as of 2027-01-01T02:59:59.707Z is -293 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:00:02,002 INFO 03:00:00 TFI=-0.4674  OFI=-0.7728  mid=49336.70   PARTIAL [not aligned]
+2027-01-01 03:00:42,576 WARNING [trades] connection #11 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 03:00:43,891 INFO [trades] connected (#12)
+2027-01-01 03:01:02,000 INFO 03:01:00 TFI=-0.8699  OFI=-0.8969  mid=49330.61  
+2027-01-01 03:01:45,528 WARNING [trades] connection #12 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 03:01:46,698 INFO [trades] connected (#13)
+2027-01-01 03:02:02,000 INFO 03:02:00 TFI=0.7952   OFI=-0.8510  mid=49375.39  
+2027-01-01 03:03:02,000 INFO 03:03:00 TFI=-0.2827  OFI=0.2120   mid=49400.01  
+2027-01-01 03:04:02,000 INFO 03:04:00 TFI=-0.8046  OFI=0.3268   mid=49382.66  
+2027-01-01 03:04:41,369 WARNING [trades] connection #13 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:04:42,823 INFO [trades] connected (#14)
+2027-01-01 03:05:02,001 INFO 03:05:00 TFI=0.4427   OFI=0.6370   mid=49352.24  
+2027-01-01 03:06:02,001 INFO 03:06:00 TFI=0.0975   OFI=0.8409   mid=49376.43  
+2027-01-01 03:06:32,431 WARNING [trades] connection #14 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:06:33,923 INFO [trades] connected (#15)
+2027-01-01 03:06:36,344 WARNING trade stream: 19 aggTrade(s) missing (ids 34773221..34773239)
+2027-01-01 03:06:36,767 INFO backfilled 19 missing trade(s) (ids 34773221..34773239) from REST
+2027-01-01 03:07:02,000 INFO 03:07:00 TFI=0.6824   OFI=0.8715   mid=49381.43  
+2027-01-01 03:08:02,001 WARNING ALIGNMENT 2027-01-01T03:08:00.000Z: OFI as of 2027-01-01T03:07:59.608Z is -392 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:08:02,001 INFO 03:08:00 TFI=-0.9206  OFI=-0.1371  mid=49398.29   PARTIAL [not aligned]
+2027-01-01 03:09:02,000 INFO 03:09:00 TFI=-0.1883  OFI=0.9655   mid=49374.04  
+2027-01-01 03:10:02,001 INFO 03:10:00 TFI=-0.7311  OFI=-0.3984  mid=49383.48  
+2027-01-01 03:11:02,001 INFO 03:11:00 TFI=-0.0157  OFI=0.6000   mid=49365.53  
+2027-01-01 03:12:02,000 INFO 03:12:00 TFI=-0.3009  OFI=0.3887   mid=49300.00  
+2027-01-01 03:13:02,000 WARNING ALIGNMENT 2027-01-01T03:13:00.000Z: OFI as of 2027-01-01T03:12:59.834Z is -166 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:13:02,000 INFO 03:13:00 TFI=0.9035   OFI=0.9213   mid=49346.54   PARTIAL [not aligned]
+2027-01-01 03:14:02,000 WARNING ALIGNMENT 2027-01-01T03:14:00.000Z: OFI as of 2027-01-01T03:13:59.516Z is -484 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:14:02,000 INFO 03:14:00 TFI=-0.8836  OFI=0.7125   mid=49332.30   PARTIAL [not aligned]
+2027-01-01 03:14:05,478 WARNING [trades] connection #15 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:14:06,968 INFO [trades] connected (#16)
+2027-01-01 03:14:20,526 WARNING trade stream: 9 aggTrade(s) missing (ids 34773483..34773491)
+2027-01-01 03:14:20,982 INFO backfilled 9 missing trade(s) (ids 34773483..34773491) from REST
+2027-01-01 03:14:53,621 WARNING [trades] connection #16 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 03:14:55,017 INFO [trades] connected (#17)
+2027-01-01 03:15:02,000 WARNING ALIGNMENT 2027-01-01T03:15:00.000Z: OFI as of 2027-01-01T03:14:59.817Z is -183 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:15:02,000 INFO 03:15:00 TFI=-0.5765  OFI=0.3161   mid=49331.71   PARTIAL [not aligned]
+2027-01-01 03:16:02,001 INFO 03:16:00 TFI=0.9389   OFI=0.4461   mid=49319.34  
+2027-01-01 03:17:02,000 WARNING ALIGNMENT 2027-01-01T03:17:00.000Z: OFI as of 2027-01-01T03:16:59.839Z is -161 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:17:02,000 INFO 03:17:00 TFI=-0.1766  OFI=0.8124   mid=49321.29   PARTIAL [not aligned]
+2027-01-01 03:17:18,033 WARNING [trades] connection #17 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 03:17:19,206 INFO [trades] connected (#18)
+2027-01-01 03:18:02,000 WARNING ALIGNMENT 2027-01-01T03:18:00.000Z: OFI as of 2027-01-01T03:17:59.810Z is -190 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:18:02,000 INFO 03:18:00 TFI=-0.0079  OFI=0.8917   mid=49296.24   PARTIAL [not aligned]
+2027-01-01 03:18:34,592 WARNING [trades] connection #18 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:18:36,080 INFO [trades] connected (#19)
+2027-01-01 03:19:02,001 INFO 03:19:00 TFI=-0.5162  OFI=0.8821   mid=49298.94  
+2027-01-01 03:20:02,000 WARNING ALIGNMENT 2027-01-01T03:20:00.000Z: OFI as of 2027-01-01T03:19:59.710Z is -290 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:20:02,000 INFO 03:20:00 TFI=0.7054   OFI=0.6047   mid=49329.82   PARTIAL [not aligned]
+2027-01-01 03:21:02,000 INFO 03:21:00 TFI=0.4603   OFI=-0.4048  mid=49351.49  
+2027-01-01 03:22:02,000 WARNING ALIGNMENT 2027-01-01T03:22:00.000Z: OFI as of 2027-01-01T03:21:59.808Z is -192 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:22:02,000 INFO 03:22:00 TFI=0.0760   OFI=0.7862   mid=49353.25   PARTIAL [not aligned]
+2027-01-01 03:23:02,000 WARNING ALIGNMENT 2027-01-01T03:23:00.000Z: OFI as of 2027-01-01T03:22:59.607Z is -393 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:23:02,000 INFO 03:23:00 TFI=-0.7789  OFI=0.5560   mid=49346.39   PARTIAL [not aligned]
+2027-01-01 03:23:11,273 WARNING [trades] connection #19 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:23:12,796 INFO [trades] connected (#20)
+2027-01-01 03:24:02,001 WARNING ALIGNMENT 2027-01-01T03:24:00.000Z: OFI as of 2027-01-01T03:23:59.756Z is -244 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:24:02,001 INFO 03:24:00 TFI=0.8973   OFI=0.4033   mid=49343.80   PARTIAL [not aligned]
+2027-01-01 03:24:15,688 WARNING [trades] connection #20 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:24:17,177 INFO [trades] connected (#21)
+2027-01-01 03:25:02,001 INFO 03:25:00 TFI=-0.5428  OFI=0.2701   mid=49325.35  
+2027-01-01 03:26:02,000 WARNING ALIGNMENT 2027-01-01T03:26:00.000Z: OFI as of 2027-01-01T03:25:59.809Z is -191 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:26:02,000 INFO 03:26:00 TFI=0.9406   OFI=0.9173   mid=49337.46   PARTIAL [not aligned]
+2027-01-01 03:27:02,000 WARNING ALIGNMENT 2027-01-01T03:27:00.000Z: OFI as of 2027-01-01T03:26:59.832Z is -168 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:27:02,000 INFO 03:27:00 TFI=-0.2124  OFI=0.8328   mid=49336.04   PARTIAL [not aligned]
+2027-01-01 03:27:09,662 WARNING [trades] connection #21 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:27:11,184 INFO [trades] connected (#22)
+2027-01-01 03:27:49,651 WARNING [trades] connection #22 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 03:27:50,998 INFO [trades] connected (#23)
+2027-01-01 03:28:12,238 INFO 03:28:00 TFI=-1.0000  OFI=0.3589   mid=49326.48  
+2027-01-01 03:29:02,001 INFO ofi_lag_ms over 60 rows (0 without a book time): min 77  p10 81  p50 93  mean 146.2  p90 249  p95 392  p99 430  max 484  | within tolerance (100 ms): 60.0%
+2027-01-01 03:29:02,001 INFO   histogram  0-20ms:0  20-40ms:0  40-60ms:0  60-80ms:6  80-100ms:30  100-200ms:17  200-1000ms:7  1000-ms:0
+2027-01-01 03:29:02,001 INFO   SYSTEMATIC: median lag 93 ms > 20 ms. In the median row, OFI describes the book 93 ms before the TFI window end; account for this before backtesting.
+2027-01-01 03:29:02,001 INFO 03:29:00 TFI=-0.4600  OFI=0.0679   mid=49335.79  
+2027-01-01 03:29:45,327 WARNING [trades] connection #23 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 03:29:46,637 INFO [trades] connected (#24)
+2027-01-01 03:30:11,827 WARNING ALIGNMENT 2027-01-01T03:30:00.000Z: OFI as of 2027-01-01T03:29:59.745Z is -255 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:30:11,827 INFO 03:30:00 TFI=-1.0000  OFI=0.7380   mid=49320.40   PARTIAL [not aligned]
+2027-01-01 03:30:44,749 WARNING [trades] connection #24 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 03:30:45,938 INFO [trades] connected (#25)
+2027-01-01 03:31:08,220 WARNING ALIGNMENT 2027-01-01T03:31:00.000Z: OFI as of 2027-01-01T03:30:59.213Z is -787 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:31:08,220 INFO 03:31:00 TFI=-1.0000  OFI=0.8066   mid=49317.44   PARTIAL [not aligned]
+2027-01-01 03:32:02,001 INFO 03:32:00 TFI=0.1443   OFI=0.0278   mid=49290.12  
+2027-01-01 03:33:02,000 WARNING ALIGNMENT 2027-01-01T03:33:00.000Z: OFI as of 2027-01-01T03:32:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:33:02,000 INFO 03:33:00 TFI=-0.3936  OFI=0.9203   mid=49285.04   PARTIAL [not aligned]
+2027-01-01 03:34:02,001 INFO 03:34:00 TFI=-0.8322  OFI=0.6128   mid=49288.18  
+2027-01-01 03:34:18,894 WARNING [trades] connection #25 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 03:34:20,228 INFO [trades] connected (#26)
+2027-01-01 03:34:53,230 WARNING [trades] connection #26 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 03:34:54,531 INFO [trades] connected (#27)
+2027-01-01 03:34:54,571 WARNING trade stream: 58 aggTrade(s) missing (ids 34774228..34774285)
+2027-01-01 03:34:55,065 INFO backfilled 58 missing trade(s) (ids 34774228..34774285) from REST
+2027-01-01 03:35:02,000 INFO 03:35:00 TFI=-1.0000  OFI=0.4395   mid=49288.03  
+2027-01-01 03:35:30,093 WARNING [trades] connection #27 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 03:35:31,331 INFO [trades] connected (#28)
+2027-01-01 03:36:02,000 WARNING ALIGNMENT 2027-01-01T03:36:00.000Z: OFI as of 2027-01-01T03:35:59.708Z is -292 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:36:02,000 INFO 03:36:00 TFI=0.8930   OFI=0.3109   mid=49287.65   PARTIAL [not aligned]
+2027-01-01 03:36:22,164 WARNING [trades] connection #28 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:36:23,625 INFO [trades] connected (#29)
+2027-01-01 03:36:25,116 WARNING trade stream: 4 aggTrade(s) missing (ids 34774359..34774362)
+2027-01-01 03:36:25,569 INFO backfilled 4 missing trade(s) (ids 34774359..34774362) from REST
+2027-01-01 03:37:02,002 INFO 03:37:00 TFI=0.7545   OFI=0.8340   mid=49298.99  
+2027-01-01 03:37:59,535 WARNING [trades] connection #29 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:38:00,999 INFO [trades] connected (#30)
+2027-01-01 03:38:08,414 WARNING ALIGNMENT 2027-01-01T03:38:00.000Z: OFI as of 2027-01-01T03:37:59.710Z is -290 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:38:08,414 INFO 03:38:00 TFI=0.9286   OFI=0.6531   mid=49287.04   PARTIAL [not aligned]
+2027-01-01 03:39:02,001 INFO 03:39:00 TFI=0.0290   OFI=0.3422   mid=49297.32  
+2027-01-01 03:40:02,000 INFO 03:40:00 TFI=-0.4705  OFI=-0.5692  mid=49281.57  
+2027-01-01 03:41:02,001 INFO 03:41:00 TFI=0.7317   OFI=0.5929   mid=49284.14  
+2027-01-01 03:41:35,792 WARNING [trades] connection #30 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:41:37,289 INFO [trades] connected (#31)
+2027-01-01 03:42:02,000 WARNING ALIGNMENT 2027-01-01T03:42:00.000Z: OFI as of 2027-01-01T03:41:59.713Z is -287 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:42:02,000 INFO 03:42:00 TFI=-0.8949  OFI=-0.0037  mid=49270.23   PARTIAL [not aligned]
+2027-01-01 03:43:02,000 WARNING ALIGNMENT 2027-01-01T03:43:00.000Z: OFI as of 2027-01-01T03:42:59.707Z is -293 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:43:02,000 INFO 03:43:00 TFI=0.0912   OFI=0.8076   mid=49248.24   PARTIAL [not aligned]
+2027-01-01 03:44:02,001 INFO 03:44:00 TFI=1.0000   OFI=-0.8331  mid=49273.37  
+2027-01-01 03:45:02,000 INFO 03:45:00 TFI=-0.0879  OFI=-0.0104  mid=49289.50  
+2027-01-01 03:46:02,001 INFO 03:46:00 TFI=-0.4779  OFI=-0.2145  mid=49295.34  
+2027-01-01 03:46:56,208 WARNING [trades] connection #31 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 03:46:57,501 INFO [trades] connected (#32)
+2027-01-01 03:47:17,054 WARNING ALIGNMENT 2027-01-01T03:47:00.000Z: OFI as of 2027-01-01T03:46:59.816Z is -184 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:47:17,055 INFO 03:47:00 TFI=-0.5246  OFI=-0.1473  mid=49295.73   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 03:48:02,000 INFO 03:48:00 TFI=-1.0000  OFI=0.1066   mid=49280.47  
+2027-01-01 03:48:12,898 WARNING [trades] connection #32 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:48:14,366 INFO [trades] connected (#33)
+2027-01-01 03:49:02,001 INFO 03:49:00 TFI=-0.2484  OFI=-0.2695  mid=49287.69  
+2027-01-01 03:50:02,000 INFO 03:50:00 TFI=-0.2809  OFI=-0.2857  mid=49290.92  
+2027-01-01 03:51:02,001 WARNING ALIGNMENT 2027-01-01T03:51:00.000Z: OFI as of 2027-01-01T03:50:59.816Z is -184 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:51:02,002 INFO 03:51:00 TFI=-1.0000  OFI=0.4469   mid=49275.02   PARTIAL [not aligned]
+2027-01-01 03:52:02,001 INFO 03:52:00 TFI=-0.9787  OFI=0.2993   mid=49250.33  
+2027-01-01 03:52:05,473 WARNING [trades] connection #33 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:52:06,961 INFO [trades] connected (#34)
+2027-01-01 03:53:02,000 INFO 03:53:00 TFI=0.7449   OFI=0.8361   mid=49221.96  
+2027-01-01 03:54:01,808 WARNING [trades] connection #34 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:54:03,331 INFO [trades] connected (#35)
+2027-01-01 03:54:15,845 WARNING ALIGNMENT 2027-01-01T03:54:00.000Z: OFI as of 2027-01-01T03:53:59.717Z is -283 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:54:15,846 INFO 03:54:00 TFI=0.9961   OFI=0.8017   mid=49222.71   PARTIAL [not aligned]
+2027-01-01 03:55:02,000 WARNING ALIGNMENT 2027-01-01T03:55:00.000Z: OFI as of 2027-01-01T03:54:59.050Z is -950 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:55:02,000 INFO 03:55:00 TFI=-0.8330  OFI=0.7439   mid=49224.38   PARTIAL [not aligned]
+2027-01-01 03:55:21,574 WARNING [trades] connection #35 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 03:55:22,904 INFO [trades] connected (#36)
+2027-01-01 03:56:02,001 WARNING ALIGNMENT 2027-01-01T03:56:00.000Z: OFI as of 2027-01-01T03:55:59.511Z is -489 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:56:02,001 INFO 03:56:00 TFI=0.3963   OFI=0.9346   mid=49231.78   PARTIAL [not aligned]
+2027-01-01 03:56:46,787 WARNING [trades] connection #36 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 03:56:48,088 INFO [trades] connected (#37)
+2027-01-01 03:57:10,626 WARNING ALIGNMENT 2027-01-01T03:57:00.000Z: OFI as of 2027-01-01T03:56:59.120Z is -880 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:57:10,626 INFO 03:57:00 TFI=-1.0000  OFI=0.7013   mid=49223.75   PARTIAL [not aligned]
+2027-01-01 03:57:43,432 WARNING [trades] connection #37 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 03:57:44,716 INFO [trades] connected (#38)
+2027-01-01 03:58:13,234 INFO 03:58:00 TFI=-1.0000  OFI=0.8886   mid=49212.09  
+2027-01-01 03:58:52,747 WARNING [trades] connection #38 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 03:58:54,307 INFO [trades] connected (#39)
+2027-01-01 03:59:17,047 WARNING ALIGNMENT 2027-01-01T03:59:00.000Z: OFI as of 2027-01-01T03:58:59.610Z is -390 ms from the TFI window end (limit 100 ms)
+2027-01-01 03:59:17,047 INFO 03:59:00 TFI=1.0000   OFI=0.7068   mid=49221.01   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 03:59:27,309 WARNING [trades] connection #39 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 03:59:28,788 INFO [trades] connected (#40)
+2027-01-01 04:00:02,000 WARNING ALIGNMENT 2027-01-01T04:00:00.000Z: OFI as of 2027-01-01T03:59:59.329Z is -671 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:00:02,000 INFO 04:00:00 TFI=1.0000   OFI=0.2862   mid=49224.61   PARTIAL [not aligned]
+2027-01-01 04:00:24,437 WARNING [trades] connection #40 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 04:00:26,012 INFO [trades] connected (#41)
+2027-01-01 04:01:02,001 INFO 04:01:00 TFI=-0.7997  OFI=0.9772   mid=49222.03  
+2027-01-01 04:01:20,874 WARNING [trades] connection #41 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 04:01:22,361 INFO [trades] connected (#42)
+2027-01-01 04:02:02,000 INFO 04:02:00 TFI=0.8929   OFI=0.7519   mid=49233.12  
+2027-01-01 04:03:02,001 INFO 04:03:00 TFI=-0.8702  OFI=0.7467   mid=49232.74  
+2027-01-01 04:03:39,695 WARNING [trades] connection #42 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:03:41,098 INFO [trades] connected (#43)
+2027-01-01 04:04:02,000 WARNING ALIGNMENT 2027-01-01T04:04:00.000Z: OFI as of 2027-01-01T04:03:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:04:02,001 INFO 04:04:00 TFI=1.0000   OFI=0.1030   mid=49219.27   PARTIAL [not aligned]
+2027-01-01 04:05:02,000 INFO 04:05:00 TFI=-0.0410  OFI=-0.3740  mid=49225.09  
+2027-01-01 04:05:47,761 WARNING [trades] connection #43 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:05:49,153 INFO [trades] connected (#44)
+2027-01-01 04:06:02,000 WARNING ALIGNMENT 2027-01-01T04:06:00.000Z: OFI as of 2027-01-01T04:05:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:06:02,001 INFO 04:06:00 TFI=-1.0000  OFI=0.4290   mid=49222.09   PARTIAL [not aligned]
+2027-01-01 04:06:42,903 WARNING [trades] connection #44 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:06:44,206 INFO [trades] connected (#45)
+2027-01-01 04:07:02,001 WARNING ALIGNMENT 2027-01-01T04:07:00.000Z: OFI as of 2027-01-01T04:06:59.509Z is -491 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:07:02,001 INFO 04:07:00 TFI=-0.9691  OFI=0.6779   mid=49211.93   PARTIAL [not aligned]
+2027-01-01 04:07:59,585 WARNING [trades] connection #45 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 04:08:01,073 INFO [trades] connected (#46)
+2027-01-01 04:08:03,808 WARNING ALIGNMENT 2027-01-01T04:08:00.000Z: OFI as of 2027-01-01T04:07:59.816Z is -184 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:08:03,808 INFO 04:08:00 TFI=1.0000   OFI=0.6789   mid=49211.93   PARTIAL [not aligned]
+2027-01-01 04:09:02,001 WARNING ALIGNMENT 2027-01-01T04:09:00.000Z: OFI as of 2027-01-01T04:08:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:09:02,001 INFO 04:09:00 TFI=0.1094   OFI=0.7463   mid=49228.08   PARTIAL [not aligned]
+2027-01-01 04:10:02,000 WARNING ALIGNMENT 2027-01-01T04:10:00.000Z: OFI as of 2027-01-01T04:09:59.708Z is -292 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:10:02,001 INFO 04:10:00 TFI=0.3506   OFI=0.6926   mid=49229.92   PARTIAL [not aligned]
+2027-01-01 04:10:44,374 WARNING [trades] connection #46 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:10:45,640 INFO [trades] connected (#47)
+2027-01-01 04:11:02,001 INFO 04:11:00 TFI=0.9552   OFI=0.5472   mid=49215.33  
+2027-01-01 04:12:02,000 INFO 04:12:00 TFI=1.0000   OFI=-0.4420  mid=49220.26  
+2027-01-01 04:13:02,000 INFO 04:13:00 TFI=0.2002   OFI=-0.7891  mid=49228.26  
+2027-01-01 04:14:02,000 WARNING ALIGNMENT 2027-01-01T04:14:00.000Z: OFI as of 2027-01-01T04:13:59.811Z is -189 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:14:02,000 INFO 04:14:00 TFI=0.9675   OFI=-0.6378  mid=49231.83   PARTIAL [not aligned]
+2027-01-01 04:15:02,000 WARNING ALIGNMENT 2027-01-01T04:15:00.000Z: OFI as of 2027-01-01T04:14:59.610Z is -390 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:15:02,000 INFO 04:15:00 TFI=-1.0000  OFI=0.6697   mid=49227.66   PARTIAL [not aligned]
+2027-01-01 04:15:04,784 WARNING [trades] connection #47 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:15:06,080 INFO [trades] connected (#48)
+2027-01-01 04:15:39,082 WARNING [trades] connection #48 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:15:40,379 INFO [trades] connected (#49)
+2027-01-01 04:16:02,001 INFO 04:16:00 TFI=1.0000   OFI=0.7106   mid=49235.88  
+2027-01-01 04:17:02,000 WARNING ALIGNMENT 2027-01-01T04:17:00.000Z: OFI as of 2027-01-01T04:16:59.714Z is -286 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:17:02,000 INFO 04:17:00 TFI=0.1624   OFI=0.7453   mid=49259.46   PARTIAL [not aligned]
+2027-01-01 04:17:49,842 WARNING [trades] connection #49 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 04:17:51,382 INFO [trades] connected (#50)
+2027-01-01 04:18:03,203 WARNING ALIGNMENT 2027-01-01T04:18:00.000Z: OFI as of 2027-01-01T04:17:59.816Z is -184 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:18:03,204 INFO 04:18:00 TFI=-1.0000  OFI=0.6821   mid=49252.93   PARTIAL [not aligned]
+2027-01-01 04:18:59,305 WARNING [trades] connection #50 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 04:19:00,762 INFO [trades] connected (#51)
+2027-01-01 04:19:17,058 INFO 04:19:00 TFI=-0.4604  OFI=0.7971   mid=49251.52   PARTIAL [trades incomplete]
+2027-01-01 04:19:57,260 WARNING [trades] connection #51 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:19:58,523 INFO [trades] connected (#52)
+2027-01-01 04:20:08,420 INFO 04:20:00 TFI=-1.0000  OFI=0.6479   mid=49248.89  
+2027-01-01 04:20:54,624 WARNING [trades] connection #52 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:20:55,872 INFO [trades] connected (#53)
+2027-01-01 04:21:07,420 INFO 04:21:00 TFI=-1.0000  OFI=0.5483   mid=49230.01  
+2027-01-01 04:22:02,000 INFO 04:22:00 TFI=0.3959   OFI=0.6214   mid=49241.54  
+2027-01-01 04:22:07,117 WARNING [trades] connection #53 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:22:08,513 INFO [trades] connected (#54)
+2027-01-01 04:23:02,000 WARNING ALIGNMENT 2027-01-01T04:23:00.000Z: OFI as of 2027-01-01T04:22:59.707Z is -293 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:23:02,000 INFO 04:23:00 TFI=0.1838   OFI=0.4922   mid=49234.46   PARTIAL [not aligned]
+2027-01-01 04:23:03,577 WARNING [trades] connection #54 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:23:04,924 INFO [trades] connected (#55)
+2027-01-01 04:23:37,927 WARNING [trades] connection #55 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:23:39,324 INFO [trades] connected (#56)
+2027-01-01 04:24:05,208 WARNING trade stream: 1 aggTrade(s) missing (ids 34775217..34775217)
+2027-01-01 04:24:05,671 INFO backfilled 1 missing trade(s) (ids 34775217..34775217) from REST
+2027-01-01 04:24:05,814 INFO 04:24:00 TFI=-1.0000  OFI=0.8496   mid=49231.44  
+2027-01-01 04:24:50,851 WARNING [trades] connection #56 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 04:24:52,314 INFO [trades] connected (#57)
+2027-01-01 04:25:05,210 WARNING ALIGNMENT 2027-01-01T04:25:00.000Z: OFI as of 2027-01-01T04:24:59.709Z is -291 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:25:05,210 INFO 04:25:00 TFI=1.0000   OFI=0.2151   mid=49241.53   PARTIAL [not aligned]
+2027-01-01 04:25:54,217 WARNING [trades] connection #57 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 04:25:55,679 INFO [trades] connected (#58)
+2027-01-01 04:26:02,001 WARNING ALIGNMENT 2027-01-01T04:26:00.000Z: OFI as of 2027-01-01T04:25:59.808Z is -192 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:26:02,001 INFO 04:26:00 TFI=0.8078   OFI=0.7733   mid=49250.31   PARTIAL [not aligned]
+2027-01-01 04:27:02,000 WARNING ALIGNMENT 2027-01-01T04:27:00.000Z: OFI as of 2027-01-01T04:26:59.608Z is -392 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:27:02,001 INFO 04:27:00 TFI=-0.9804  OFI=-0.8310  mid=49222.38   PARTIAL [not aligned]
+2027-01-01 04:27:23,938 WARNING [trades] connection #58 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 04:27:25,368 INFO [trades] connected (#59)
+2027-01-01 04:27:58,370 WARNING [trades] connection #59 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:27:59,728 INFO [trades] connected (#60)
+2027-01-01 04:28:01,198 WARNING trade stream: 2 aggTrade(s) missing (ids 34775271..34775272)
+2027-01-01 04:28:01,637 INFO backfilled 2 missing trade(s) (ids 34775271..34775272) from REST
+2027-01-01 04:28:02,001 INFO 04:28:00 TFI=1.0000   OFI=-0.8807  mid=49218.78  
+2027-01-01 04:28:43,462 WARNING [trades] connection #60 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:28:44,863 INFO [trades] connected (#61)
+2027-01-01 04:28:45,276 WARNING trade stream: 6 aggTrade(s) missing (ids 34775282..34775287)
+2027-01-01 04:28:45,663 INFO backfilled 6 missing trade(s) (ids 34775282..34775287) from REST
+2027-01-01 04:29:02,001 INFO ofi_lag_ms over 120 rows (0 without a book time): min 66  p10 81  p50 93  mean 180.6  p90 390  p95 484  p99 862  max 950  | within tolerance (100 ms): 55.8%
+2027-01-01 04:29:02,001 INFO   histogram  0-20ms:0  20-40ms:0  40-60ms:0  60-80ms:12  80-100ms:55  100-200ms:27  200-1000ms:26  1000-ms:0
+2027-01-01 04:29:02,001 INFO   SYSTEMATIC: median lag 93 ms > 20 ms. In the median row, OFI describes the book 93 ms before the TFI window end; account for this before backtesting.
+2027-01-01 04:29:02,001 INFO 04:29:00 TFI=1.0000   OFI=-0.9288  mid=49242.81  
+2027-01-01 04:29:18,281 WARNING [trades] connection #61 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:29:19,652 INFO [trades] connected (#62)
+2027-01-01 04:29:52,654 WARNING [trades] connection #62 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:29:53,927 INFO [trades] connected (#63)
+2027-01-01 04:30:11,259 WARNING trade stream: 8 aggTrade(s) missing (ids 34775290..34775297)
+2027-01-01 04:30:11,690 INFO backfilled 8 missing trade(s) (ids 34775290..34775297) from REST
+2027-01-01 04:30:11,834 INFO 04:30:00 TFI=-1.0000  OFI=0.2366   mid=49235.10  
+2027-01-01 04:30:50,617 WARNING [trades] connection #63 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 04:30:52,100 INFO [trades] connected (#64)
+2027-01-01 04:31:17,044 WARNING ALIGNMENT 2027-01-01T04:31:00.000Z: OFI as of 2027-01-01T04:30:59.545Z is -455 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:31:17,044 INFO 04:31:00 TFI=-1.0000  OFI=-0.0937  mid=49218.38   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 04:32:02,000 WARNING ALIGNMENT 2027-01-01T04:32:00.000Z: OFI as of 2027-01-01T04:31:59.816Z is -184 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:32:02,001 INFO 04:32:00 TFI=0.5044   OFI=0.3758   mid=49215.04   PARTIAL [not aligned]
+2027-01-01 04:32:24,088 WARNING [trades] connection #64 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 04:32:25,646 INFO [trades] connected (#65)
+2027-01-01 04:32:26,385 WARNING trade stream: 5 aggTrade(s) missing (ids 34775339..34775343)
+2027-01-01 04:32:26,821 INFO backfilled 5 missing trade(s) (ids 34775339..34775343) from REST
+2027-01-01 04:33:02,000 WARNING ALIGNMENT 2027-01-01T04:33:00.000Z: OFI as of 2027-01-01T04:32:57.607Z is -2393 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:33:02,000 INFO 04:33:00 TFI=-0.7727  OFI=-0.0027  mid=49206.98   PARTIAL [not aligned]
+2027-01-01 04:34:02,000 INFO 04:34:00 TFI=-0.8413  OFI=-0.2319  mid=49202.29  
+2027-01-01 04:34:24,836 WARNING [trades] connection #65 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:34:26,178 INFO [trades] connected (#66)
+2027-01-01 04:35:02,000 WARNING ALIGNMENT 2027-01-01T04:35:00.000Z: OFI as of 2027-01-01T04:34:59.713Z is -287 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:35:02,001 INFO 04:35:00 TFI=0.6103   OFI=-0.2526  mid=49190.15   PARTIAL [not aligned]
+2027-01-01 04:35:44,591 WARNING [trades] connection #66 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:35:45,877 INFO [trades] connected (#67)
+2027-01-01 04:36:01,709 WARNING trade stream: 4 aggTrade(s) missing (ids 34775397..34775400)
+2027-01-01 04:36:02,123 INFO backfilled 4 missing trade(s) (ids 34775397..34775400) from REST
+2027-01-01 04:36:02,201 INFO 04:36:00 TFI=-0.9281  OFI=-0.0814  mid=49198.49  
+2027-01-01 04:36:42,589 WARNING [trades] connection #67 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:36:43,873 INFO [trades] connected (#68)
+2027-01-01 04:37:02,000 WARNING ALIGNMENT 2027-01-01T04:37:00.000Z: OFI as of 2027-01-01T04:36:59.709Z is -291 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:37:02,000 INFO 04:37:00 TFI=-0.7988  OFI=-0.8770  mid=49201.57   PARTIAL [not aligned]
+2027-01-01 04:37:38,627 WARNING [trades] connection #68 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 04:37:39,832 INFO [trades] connected (#69)
+2027-01-01 04:38:02,000 WARNING ALIGNMENT 2027-01-01T04:38:00.000Z: OFI as of 2027-01-01T04:37:59.809Z is -191 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:38:02,001 INFO 04:38:00 TFI=-1.0000  OFI=-0.0813  mid=49182.00   PARTIAL [not aligned]
+2027-01-01 04:38:16,056 WARNING [trades] connection #69 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:38:17,456 INFO [trades] connected (#70)
+2027-01-01 04:39:02,001 INFO 04:39:00 TFI=1.0000   OFI=-0.2594  mid=49182.01  
+2027-01-01 04:40:02,001 INFO 04:40:00 TFI=-0.8948  OFI=-0.8344  mid=49158.79  
+2027-01-01 04:41:02,000 WARNING ALIGNMENT 2027-01-01T04:41:00.000Z: OFI as of 2027-01-01T04:40:59.808Z is -192 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:41:02,000 INFO 04:41:00 TFI=-0.9102  OFI=0.1133   mid=49100.14   PARTIAL [not aligned]
+2027-01-01 04:41:36,578 WARNING [trades] connection #70 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 04:41:38,086 INFO [trades] connected (#71)
+2027-01-01 04:42:11,088 WARNING [trades] connection #71 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:42:12,377 INFO [trades] connected (#72)
+2027-01-01 04:42:17,036 WARNING ALIGNMENT 2027-01-01T04:42:00.000Z: OFI as of 2027-01-01T04:41:59.508Z is -492 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:42:17,036 INFO 04:42:00 TFI=1.0000   OFI=-0.3767  mid=49131.49   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 04:42:58,371 WARNING [trades] connection #72 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 04:42:59,893 INFO [trades] connected (#73)
+2027-01-01 04:43:05,210 WARNING ALIGNMENT 2027-01-01T04:43:00.000Z: OFI as of 2027-01-01T04:42:59.820Z is -180 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:43:05,210 INFO 04:43:00 TFI=1.0000   OFI=-0.0928  mid=49148.98   PARTIAL [not aligned]
+2027-01-01 04:44:02,000 INFO 04:44:00 TFI=0.3202   OFI=0.0896   mid=49155.15  
+2027-01-01 04:45:02,001 INFO 04:45:00 TFI=0.7125   OFI=-0.2201  mid=49155.15  
+2027-01-01 04:45:56,909 WARNING [trades] connection #73 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:45:58,303 INFO [trades] connected (#74)
+2027-01-01 04:46:02,001 WARNING ALIGNMENT 2027-01-01T04:46:00.000Z: OFI as of 2027-01-01T04:45:59.613Z is -387 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:46:02,001 INFO 04:46:00 TFI=0.8071   OFI=-0.4686  mid=49155.15   PARTIAL [not aligned]
+2027-01-01 04:47:02,000 WARNING ALIGNMENT 2027-01-01T04:47:00.000Z: OFI as of 2027-01-01T04:46:59.714Z is -286 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:47:02,000 INFO 04:47:00 TFI=-1.0000  OFI=0.3083   mid=49124.65   PARTIAL [not aligned]
+2027-01-01 04:47:49,553 WARNING [trades] connection #74 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:47:50,971 INFO [trades] connected (#75)
+2027-01-01 04:48:02,000 INFO 04:48:00 TFI=-0.2162  OFI=-0.0625  mid=49122.82  
+2027-01-01 04:49:02,000 WARNING ALIGNMENT 2027-01-01T04:49:00.000Z: OFI as of 2027-01-01T04:48:59.809Z is -191 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:49:02,000 INFO 04:49:00 TFI=-0.1877  OFI=0.0299   mid=49140.33   PARTIAL [not aligned]
+2027-01-01 04:49:30,230 WARNING [trades] connection #75 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:49:31,493 INFO [trades] connected (#76)
+2027-01-01 04:50:02,000 WARNING ALIGNMENT 2027-01-01T04:50:00.000Z: OFI as of 2027-01-01T04:49:58.923Z is -1077 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:50:02,000 INFO 04:50:00 TFI=1.0000   OFI=-0.5995  mid=49155.76   PARTIAL [not aligned]
+2027-01-01 04:50:49,140 WARNING [trades] connection #76 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:50:50,424 INFO [trades] connected (#77)
+2027-01-01 04:51:02,000 WARNING ALIGNMENT 2027-01-01T04:51:00.000Z: OFI as of 2027-01-01T04:50:59.313Z is -687 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:51:02,000 INFO 04:51:00 TFI=-0.7996  OFI=-0.0937  mid=49162.70   PARTIAL [not aligned]
+2027-01-01 04:52:02,001 WARNING ALIGNMENT 2027-01-01T04:52:00.000Z: OFI as of 2027-01-01T04:51:59.607Z is -393 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:52:02,001 INFO 04:52:00 TFI=-0.0462  OFI=-0.7667  mid=49167.23   PARTIAL [not aligned]
+2027-01-01 04:53:02,001 WARNING ALIGNMENT 2027-01-01T04:53:00.000Z: OFI as of 2027-01-01T04:52:59.713Z is -287 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:53:02,001 INFO 04:53:00 TFI=-0.0616  OFI=-0.3103  mid=49147.02   PARTIAL [not aligned]
+2027-01-01 04:54:02,002 WARNING ALIGNMENT 2027-01-01T04:54:00.000Z: OFI as of 2027-01-01T04:53:59.407Z is -593 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:54:02,002 INFO 04:54:00 TFI=-0.1347  OFI=-0.1605  mid=49158.80   PARTIAL [not aligned]
+2027-01-01 04:54:07,363 WARNING [trades] connection #77 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:54:08,671 INFO [trades] connected (#78)
+2027-01-01 04:54:47,507 WARNING [trades] connection #78 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 04:54:48,737 INFO [trades] connected (#79)
+2027-01-01 04:55:14,435 WARNING ALIGNMENT 2027-01-01T04:55:00.000Z: OFI as of 2027-01-01T04:54:59.615Z is -385 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:55:14,436 INFO 04:55:00 TFI=-1.0000  OFI=-0.0226  mid=49154.77   PARTIAL [not aligned]
+2027-01-01 04:56:02,002 WARNING ALIGNMENT 2027-01-01T04:56:00.000Z: OFI as of 2027-01-01T04:55:58.724Z is -1276 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:56:02,002 INFO 04:56:00 TFI=-0.4028  OFI=-0.2831  mid=49166.25   PARTIAL [not aligned]
+2027-01-01 04:56:35,424 WARNING [trades] connection #79 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 04:56:37,129 INFO [trades] connected (#80)
+2027-01-01 04:57:02,001 WARNING ALIGNMENT 2027-01-01T04:57:00.000Z: OFI as of 2027-01-01T04:56:59.830Z is -170 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:57:02,001 INFO 04:57:00 TFI=0.4106   OFI=-0.0384  mid=49157.41   PARTIAL [not aligned]
+2027-01-01 04:58:02,001 WARNING ALIGNMENT 2027-01-01T04:58:00.000Z: OFI as of 2027-01-01T04:57:59.613Z is -387 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:58:02,002 INFO 04:58:00 TFI=0.0291   OFI=-0.5902  mid=49154.72   PARTIAL [not aligned]
+2027-01-01 04:59:02,001 WARNING ALIGNMENT 2027-01-01T04:59:00.000Z: OFI as of 2027-01-01T04:58:59.611Z is -389 ms from the TFI window end (limit 100 ms)
+2027-01-01 04:59:02,001 INFO 04:59:00 TFI=0.2737   OFI=-0.0966  mid=49161.00   PARTIAL [not aligned]
+2027-01-01 05:00:02,000 WARNING ALIGNMENT 2027-01-01T05:00:00.000Z: OFI as of 2027-01-01T04:59:59.308Z is -692 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:00:02,000 INFO 05:00:00 TFI=0.7488   OFI=-0.2585  mid=49144.26   PARTIAL [not aligned]
+2027-01-01 05:01:02,000 WARNING ALIGNMENT 2027-01-01T05:01:00.000Z: OFI as of 2027-01-01T05:00:59.510Z is -490 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:01:02,000 INFO 05:01:00 TFI=0.9409   OFI=-0.2140  mid=49149.51   PARTIAL [not aligned]
+2027-01-01 05:02:02,000 WARNING ALIGNMENT 2027-01-01T05:02:00.000Z: OFI as of 2027-01-01T05:01:59.810Z is -190 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:02:02,000 INFO 05:02:00 TFI=0.0210   OFI=0.2181   mid=49156.12   PARTIAL [not aligned]
+2027-01-01 05:03:02,001 INFO 05:03:00 TFI=-0.2498  OFI=-0.9906  mid=49123.90  
+2027-01-01 05:04:02,000 WARNING ALIGNMENT 2027-01-01T05:04:00.000Z: OFI as of 2027-01-01T05:03:59.509Z is -491 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:04:02,001 INFO 05:04:00 TFI=0.3953   OFI=-0.5670  mid=49137.40   PARTIAL [not aligned]
+2027-01-01 05:05:02,000 INFO 05:05:00 TFI=0.5409   OFI=-0.9830  mid=49120.57  
+2027-01-01 05:06:02,000 INFO 05:06:00 TFI=-0.5315  OFI=0.6403   mid=49155.61  
+2027-01-01 05:07:02,000 WARNING ALIGNMENT 2027-01-01T05:07:00.000Z: OFI as of 2027-01-01T05:06:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:07:02,000 INFO 05:07:00 TFI=0.9130   OFI=-0.6152  mid=49177.41   PARTIAL [not aligned]
+2027-01-01 05:08:02,001 INFO 05:08:00 TFI=-0.8932  OFI=-0.7128  mid=49158.27  
+2027-01-01 05:09:02,000 INFO 05:09:00 TFI=-0.2232  OFI=-0.5145  mid=49158.68  
+2027-01-01 05:10:02,000 WARNING ALIGNMENT 2027-01-01T05:10:00.000Z: OFI as of 2027-01-01T05:09:59.818Z is -182 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:10:02,000 INFO 05:10:00 TFI=0.8501   OFI=-0.2142  mid=49159.46   PARTIAL [not aligned]
+2027-01-01 05:11:02,001 INFO 05:11:00 TFI=0.9010   OFI=-0.4344  mid=49172.08  
+2027-01-01 05:12:02,002 INFO 05:12:00 TFI=0.9096   OFI=0.1222   mid=49216.77  
+2027-01-01 05:13:02,000 WARNING ALIGNMENT 2027-01-01T05:13:00.000Z: OFI as of 2027-01-01T05:12:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:13:02,000 INFO 05:13:00 TFI=-0.4939  OFI=-0.4285  mid=49205.48   PARTIAL [not aligned]
+2027-01-01 05:14:02,000 WARNING ALIGNMENT 2027-01-01T05:14:00.000Z: OFI as of 2027-01-01T05:13:59.610Z is -390 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:14:02,000 INFO 05:14:00 TFI=0.3365   OFI=-0.2953  mid=49214.81   PARTIAL [not aligned]
+2027-01-01 05:14:53,002 WARNING [trades] connection #80 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 05:14:54,556 INFO [trades] connected (#81)
+2027-01-01 05:15:17,047 WARNING ALIGNMENT 2027-01-01T05:15:00.000Z: OFI as of 2027-01-01T05:14:59.209Z is -791 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:15:17,047 INFO 05:15:00 TFI=1.0000   OFI=-0.4428  mid=49193.05   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 05:15:27,558 WARNING [trades] connection #81 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 05:15:28,868 INFO [trades] connected (#82)
+2027-01-01 05:16:01,870 WARNING [trades] connection #82 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:16:03,136 INFO [trades] connected (#83)
+2027-01-01 05:16:03,715 WARNING trade stream: 1 aggTrade(s) missing (ids 34776092..34776092)
+2027-01-01 05:16:04,179 INFO backfilled 1 missing trade(s) (ids 34776092..34776092) from REST
+2027-01-01 05:16:04,210 WARNING ALIGNMENT 2027-01-01T05:16:00.000Z: OFI as of 2027-01-01T05:15:59.609Z is -391 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:16:04,210 INFO 05:16:00 TFI=-1.0000  OFI=-0.5855  mid=49180.58   PARTIAL [not aligned]
+2027-01-01 05:17:02,000 WARNING ALIGNMENT 2027-01-01T05:17:00.000Z: OFI as of 2027-01-01T05:16:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:17:02,000 INFO 05:17:00 TFI=-0.3743  OFI=-0.6540  mid=49163.06   PARTIAL [not aligned]
+2027-01-01 05:17:49,588 WARNING [trades] connection #83 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 05:17:51,046 INFO [trades] connected (#84)
+2027-01-01 05:18:17,046 INFO 05:18:00 TFI=-0.5833  OFI=-0.6330  mid=49142.46   PARTIAL [trades incomplete]
+2027-01-01 05:18:24,048 WARNING [trades] connection #84 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:18:25,322 INFO [trades] connected (#85)
+2027-01-01 05:18:58,326 WARNING [trades] connection #85 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 05:18:59,875 INFO [trades] connected (#86)
+2027-01-01 05:19:07,255 WARNING trade stream: 2 aggTrade(s) missing (ids 34776117..34776118)
+2027-01-01 05:19:07,703 INFO backfilled 2 missing trade(s) (ids 34776117..34776118) from REST
+2027-01-01 05:19:07,819 WARNING ALIGNMENT 2027-01-01T05:19:00.000Z: OFI as of 2027-01-01T05:18:59.709Z is -291 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:19:07,819 INFO 05:19:00 TFI=-1.0000  OFI=-0.9568  mid=49139.37   PARTIAL [not aligned]
+2027-01-01 05:20:02,000 WARNING ALIGNMENT 2027-01-01T05:20:00.000Z: OFI as of 2027-01-01T05:19:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:20:02,000 INFO 05:20:00 TFI=0.6937   OFI=-0.6706  mid=49153.60   PARTIAL [not aligned]
+2027-01-01 05:21:02,001 WARNING ALIGNMENT 2027-01-01T05:21:00.000Z: OFI as of 2027-01-01T05:20:59.813Z is -187 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:21:02,001 INFO 05:21:00 TFI=-0.5998  OFI=0.2932   mid=49161.45   PARTIAL [not aligned]
+2027-01-01 05:21:34,556 WARNING [trades] connection #86 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 05:21:35,926 INFO [trades] connected (#87)
+2027-01-01 05:22:02,000 WARNING ALIGNMENT 2027-01-01T05:22:00.000Z: OFI as of 2027-01-01T05:21:59.318Z is -682 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:22:02,001 INFO 05:22:00 TFI=-1.0000  OFI=-0.5100  mid=49153.96   PARTIAL [not aligned]
+2027-01-01 05:22:12,244 WARNING [trades] connection #87 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:22:13,588 INFO [trades] connected (#88)
+2027-01-01 05:22:32,738 WARNING trade stream: 6 aggTrade(s) missing (ids 34776170..34776175)
+2027-01-01 05:22:33,212 INFO backfilled 6 missing trade(s) (ids 34776170..34776175) from REST
+2027-01-01 05:23:02,000 INFO 05:23:00 TFI=-0.9645  OFI=-0.1584  mid=49138.68  
+2027-01-01 05:23:24,569 WARNING [trades] connection #88 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:23:25,833 INFO [trades] connected (#89)
+2027-01-01 05:24:02,001 INFO 05:24:00 TFI=0.9652   OFI=-0.0745  mid=49148.34  
+2027-01-01 05:24:57,836 WARNING [trades] connection #89 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 05:24:59,312 INFO [trades] connected (#90)
+2027-01-01 05:25:17,048 WARNING ALIGNMENT 2027-01-01T05:25:00.000Z: OFI as of 2027-01-01T05:24:59.608Z is -392 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:25:17,048 INFO 05:25:00 TFI=-1.0000  OFI=0.3886   mid=49140.69   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 05:25:32,314 WARNING [trades] connection #90 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:25:33,568 INFO [trades] connected (#91)
+2027-01-01 05:26:02,001 WARNING ALIGNMENT 2027-01-01T05:26:00.000Z: OFI as of 2027-01-01T05:25:59.814Z is -186 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:26:02,001 INFO 05:26:00 TFI=1.0000   OFI=-0.4445  mid=49146.60   PARTIAL [not aligned]
+2027-01-01 05:26:30,749 WARNING [trades] connection #91 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 05:26:32,158 INFO [trades] connected (#92)
+2027-01-01 05:27:02,000 WARNING ALIGNMENT 2027-01-01T05:27:00.000Z: OFI as of 2027-01-01T05:26:59.830Z is -170 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:27:02,000 INFO 05:27:00 TFI=1.0000   OFI=-0.0360  mid=49152.59   PARTIAL [not aligned]
+2027-01-01 05:27:06,676 WARNING [trades] connection #92 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 05:27:08,073 INFO [trades] connected (#93)
+2027-01-01 05:27:15,004 WARNING trade stream: 7 aggTrade(s) missing (ids 34776228..34776234)
+2027-01-01 05:27:15,435 INFO backfilled 7 missing trade(s) (ids 34776228..34776234) from REST
+2027-01-01 05:28:01,044 WARNING [trades] connection #93 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 05:28:02,485 INFO [trades] connected (#94)
+2027-01-01 05:28:06,621 WARNING ALIGNMENT 2027-01-01T05:28:00.000Z: OFI as of 2027-01-01T05:27:59.808Z is -192 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:28:06,621 INFO 05:28:00 TFI=-0.0061  OFI=-0.4002  mid=49153.07   PARTIAL [not aligned]
+2027-01-01 05:29:02,001 INFO ofi_lag_ms over 180 rows (0 without a book time): min 49  p10 82  p50 175  mean 227.9  p90 458  p95 682  p99 1119  max 2393  | within tolerance (100 ms): 47.2%
+2027-01-01 05:29:02,001 INFO   histogram  0-20ms:0  20-40ms:0  40-60ms:1  60-80ms:15  80-100ms:69  100-200ms:44  200-1000ms:48  1000-ms:3
+2027-01-01 05:29:02,001 INFO   SYSTEMATIC: median lag 175 ms > 20 ms. In the median row, OFI describes the book 175 ms before the TFI window end; account for this before backtesting.
+2027-01-01 05:29:02,001 WARNING ALIGNMENT 2027-01-01T05:29:00.000Z: OFI as of 2027-01-01T05:28:59.815Z is -185 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:29:02,001 INFO 05:29:00 TFI=-0.3397  OFI=0.3369   mid=49158.05   PARTIAL [not aligned]
+2027-01-01 05:30:02,000 WARNING ALIGNMENT 2027-01-01T05:30:00.000Z: OFI as of 2027-01-01T05:29:59.711Z is -289 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:30:02,000 INFO 05:30:00 TFI=-0.4419  OFI=0.1829   mid=49144.88   PARTIAL [not aligned]
+2027-01-01 05:30:31,978 WARNING [trades] connection #94 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 05:30:33,397 INFO [trades] connected (#95)
+2027-01-01 05:31:06,398 WARNING [trades] connection #95 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 05:31:07,908 INFO [trades] connected (#96)
+2027-01-01 05:31:08,125 WARNING trade stream: 4 aggTrade(s) missing (ids 34776313..34776316)
+2027-01-01 05:31:08,598 INFO backfilled 4 missing trade(s) (ids 34776313..34776316) from REST
+2027-01-01 05:31:08,618 WARNING ALIGNMENT 2027-01-01T05:31:00.000Z: OFI as of 2027-01-01T05:30:59.610Z is -390 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:31:08,618 INFO 05:31:00 TFI=1.0000   OFI=-0.2201  mid=49158.29   PARTIAL [not aligned]
+2027-01-01 05:31:57,375 WARNING [trades] connection #96 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 05:31:58,788 INFO [trades] connected (#97)
+2027-01-01 05:32:15,202 WARNING trade stream: 4 aggTrade(s) missing (ids 34776334..34776337)
+2027-01-01 05:32:15,669 INFO backfilled 4 missing trade(s) (ids 34776334..34776337) from REST
+2027-01-01 05:32:15,843 WARNING ALIGNMENT 2027-01-01T05:32:00.000Z: OFI as of 2027-01-01T05:31:59.309Z is -691 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:32:15,843 INFO 05:32:00 TFI=-0.3514  OFI=0.2375   mid=49175.15   PARTIAL [not aligned]
+2027-01-01 05:33:02,000 WARNING ALIGNMENT 2027-01-01T05:33:00.000Z: OFI as of 2027-01-01T05:32:59.813Z is -187 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:33:02,000 INFO 05:33:00 TFI=0.9274   OFI=0.2119   mid=49154.98   PARTIAL [not aligned]
+2027-01-01 05:33:07,633 WARNING [trades] connection #97 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 05:33:09,036 INFO [trades] connected (#98)
+2027-01-01 05:33:42,037 WARNING [trades] connection #98 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 05:33:43,581 INFO [trades] connected (#99)
+2027-01-01 05:34:02,000 INFO 05:34:00 TFI=1.0000   OFI=-0.6831  mid=49159.89  
+2027-01-01 05:34:41,366 WARNING [trades] connection #99 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:34:42,633 INFO [trades] connected (#100)
+2027-01-01 05:35:02,000 WARNING ALIGNMENT 2027-01-01T05:35:00.000Z: OFI as of 2027-01-01T05:34:59.813Z is -187 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:35:02,000 INFO 05:35:00 TFI=0.4810   OFI=-0.6720  mid=49170.44   PARTIAL [not aligned]
+2027-01-01 05:36:00,856 WARNING [trades] connection #100 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 05:36:02,242 INFO [trades] connected (#101)
+2027-01-01 05:36:17,036 WARNING ALIGNMENT 2027-01-01T05:36:00.000Z: OFI as of 2027-01-01T05:35:59.811Z is -189 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:36:17,036 INFO 05:36:00 TFI=1.0000   OFI=-0.4567  mid=49169.04   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 05:36:35,244 WARNING [trades] connection #101 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 05:36:36,429 INFO [trades] connected (#102)
+2027-01-01 05:37:02,000 WARNING ALIGNMENT 2027-01-01T05:37:00.000Z: OFI as of 2027-01-01T05:36:59.623Z is -377 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:37:02,000 INFO 05:37:00 TFI=-        OFI=-0.1193  mid=49160.17   PARTIAL [not aligned]
+2027-01-01 05:37:46,659 WARNING [trades] connection #102 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:37:47,915 INFO [trades] connected (#103)
+2027-01-01 05:38:17,040 INFO 05:38:00 TFI=0.0019   OFI=-0.4734  mid=49152.61   PARTIAL [trades incomplete]
+2027-01-01 05:38:20,918 WARNING [trades] connection #103 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:38:22,213 INFO [trades] connected (#104)
+2027-01-01 05:38:55,729 WARNING [trades] connection #104 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 05:38:57,254 INFO [trades] connected (#105)
+2027-01-01 05:39:04,605 WARNING ALIGNMENT 2027-01-01T05:39:00.000Z: OFI as of 2027-01-01T05:38:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:39:04,605 INFO 05:39:00 TFI=-1.0000  OFI=-0.5292  mid=49136.58   PARTIAL [not aligned]
+2027-01-01 05:40:02,000 WARNING ALIGNMENT 2027-01-01T05:40:00.000Z: OFI as of 2027-01-01T05:39:59.408Z is -592 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:40:02,000 INFO 05:40:00 TFI=-0.0697  OFI=-0.1438  mid=49167.70   PARTIAL [not aligned]
+2027-01-01 05:40:43,416 WARNING [trades] connection #105 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 05:40:44,597 INFO [trades] connected (#106)
+2027-01-01 05:41:17,041 WARNING ALIGNMENT 2027-01-01T05:41:00.000Z: OFI as of 2027-01-01T05:40:59.814Z is -186 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:41:17,041 INFO 05:41:00 TFI=-0.9731  OFI=0.3378   mid=49170.15   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 05:41:17,600 WARNING [trades] connection #106 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:41:18,902 INFO [trades] connected (#107)
+2027-01-01 05:42:02,001 WARNING ALIGNMENT 2027-01-01T05:42:00.000Z: OFI as of 2027-01-01T05:41:59.709Z is -291 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:42:02,001 INFO 05:42:00 TFI=0.7937   OFI=0.2230   mid=49172.19   PARTIAL [not aligned]
+2027-01-01 05:43:02,002 INFO 05:43:00 TFI=0.5651   OFI=-0.5803  mid=49187.83  
+2027-01-01 05:43:16,924 WARNING [trades] connection #107 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 05:43:18,530 INFO [trades] connected (#108)
+2027-01-01 05:43:18,801 WARNING trade stream: 11 aggTrade(s) missing (ids 34776458..34776468)
+2027-01-01 05:43:19,226 INFO backfilled 11 missing trade(s) (ids 34776458..34776468) from REST
+2027-01-01 05:44:02,000 WARNING ALIGNMENT 2027-01-01T05:44:00.000Z: OFI as of 2027-01-01T05:43:59.309Z is -691 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:44:02,000 INFO 05:44:00 TFI=-0.9323  OFI=-0.6202  mid=49148.36   PARTIAL [not aligned]
+2027-01-01 05:45:02,000 WARNING ALIGNMENT 2027-01-01T05:45:00.000Z: OFI as of 2027-01-01T05:44:59.514Z is -486 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:45:02,000 INFO 05:45:00 TFI=0.0975   OFI=-0.6135  mid=49133.74   PARTIAL [not aligned]
+2027-01-01 05:46:02,000 INFO 05:46:00 TFI=-0.8011  OFI=-0.2791  mid=49142.08  
+2027-01-01 05:46:28,862 WARNING [trades] connection #108 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:46:30,147 INFO [trades] connected (#109)
+2027-01-01 05:47:02,000 INFO 05:47:00 TFI=0.7947   OFI=0.5841   mid=49140.38  
+2027-01-01 05:48:02,000 WARNING ALIGNMENT 2027-01-01T05:48:00.000Z: OFI as of 2027-01-01T05:47:59.713Z is -287 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:48:02,000 INFO 05:48:00 TFI=0.2215   OFI=-0.3012  mid=49147.06   PARTIAL [not aligned]
+2027-01-01 05:48:04,650 WARNING [trades] connection #109 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 05:48:06,170 INFO [trades] connected (#110)
+2027-01-01 05:49:02,001 WARNING ALIGNMENT 2027-01-01T05:49:00.000Z: OFI as of 2027-01-01T05:48:59.227Z is -773 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:49:02,001 INFO 05:49:00 TFI=0.7002   OFI=0.0815   mid=49153.99   PARTIAL [not aligned]
+2027-01-01 05:49:20,729 WARNING [trades] connection #110 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 05:49:22,092 INFO [trades] connected (#111)
+2027-01-01 05:50:02,001 INFO 05:50:00 TFI=0.8970   OFI=0.4207   mid=49160.46  
+2027-01-01 05:50:42,739 WARNING [trades] connection #111 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:50:44,026 INFO [trades] connected (#112)
+2027-01-01 05:51:02,001 INFO 05:51:00 TFI=-0.2484  OFI=0.1335   mid=49165.36  
+2027-01-01 05:52:02,002 WARNING ALIGNMENT 2027-01-01T05:52:00.000Z: OFI as of 2027-01-01T05:51:59.613Z is -387 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:52:02,002 INFO 05:52:00 TFI=-0.8886  OFI=-0.0896  mid=49159.74   PARTIAL [not aligned]
+2027-01-01 05:52:23,328 WARNING [trades] connection #112 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:52:24,639 INFO [trades] connected (#113)
+2027-01-01 05:53:02,000 INFO 05:53:00 TFI=1.0000   OFI=0.2004   mid=49157.77  
+2027-01-01 05:53:11,420 WARNING [trades] connection #113 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 05:53:12,895 INFO [trades] connected (#114)
+2027-01-01 05:53:20,602 WARNING trade stream: 4 aggTrade(s) missing (ids 34776629..34776632)
+2027-01-01 05:53:21,018 INFO backfilled 4 missing trade(s) (ids 34776629..34776632) from REST
+2027-01-01 05:54:02,001 WARNING ALIGNMENT 2027-01-01T05:54:00.000Z: OFI as of 2027-01-01T05:53:59.607Z is -393 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:54:02,001 INFO 05:54:00 TFI=1.0000   OFI=-0.3205  mid=49176.57   PARTIAL [not aligned]
+2027-01-01 05:54:09,416 WARNING [trades] connection #114 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:54:10,642 INFO [trades] connected (#115)
+2027-01-01 05:54:48,779 WARNING [trades] connection #115 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 05:54:50,339 INFO [trades] connected (#116)
+2027-01-01 05:55:11,361 WARNING trade stream: 8 aggTrade(s) missing (ids 34776649..34776656)
+2027-01-01 05:55:11,814 INFO backfilled 8 missing trade(s) (ids 34776649..34776656) from REST
+2027-01-01 05:55:11,829 INFO 05:55:00 TFI=-0.0126  OFI=-0.2571  mid=49170.67  
+2027-01-01 05:55:44,363 WARNING [trades] connection #116 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 05:55:45,751 INFO [trades] connected (#117)
+2027-01-01 05:56:17,048 WARNING ALIGNMENT 2027-01-01T05:56:00.000Z: OFI as of 2027-01-01T05:55:59.813Z is -187 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:56:17,048 INFO 05:56:00 TFI=1.0000   OFI=-0.5623  mid=49168.76   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 05:56:18,754 WARNING [trades] connection #117 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 05:56:20,087 INFO [trades] connected (#118)
+2027-01-01 05:57:02,000 WARNING ALIGNMENT 2027-01-01T05:57:00.000Z: OFI as of 2027-01-01T05:56:59.808Z is -192 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:57:02,000 INFO 05:57:00 TFI=-0.3631  OFI=0.6627   mid=49173.96   PARTIAL [not aligned]
+2027-01-01 05:57:44,079 WARNING [trades] connection #118 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 05:57:45,447 INFO [trades] connected (#119)
+2027-01-01 05:57:53,007 WARNING trade stream: 3 aggTrade(s) missing (ids 34776682..34776684)
+2027-01-01 05:57:53,451 INFO backfilled 3 missing trade(s) (ids 34776682..34776684) from REST
+2027-01-01 05:58:02,000 WARNING ALIGNMENT 2027-01-01T05:58:00.000Z: OFI as of 2027-01-01T05:57:59.419Z is -581 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:58:02,000 INFO 05:58:00 TFI=-1.0000  OFI=-0.0843  mid=49171.37   PARTIAL [not aligned]
+2027-01-01 05:58:34,946 WARNING [trades] connection #119 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:58:36,245 INFO [trades] connected (#120)
+2027-01-01 05:59:09,248 WARNING [trades] connection #120 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 05:59:10,522 INFO [trades] connected (#121)
+2027-01-01 05:59:14,505 WARNING trade stream: 1 aggTrade(s) missing (ids 34776690..34776690)
+2027-01-01 05:59:14,984 INFO backfilled 1 missing trade(s) (ids 34776690..34776690) from REST
+2027-01-01 05:59:15,040 WARNING ALIGNMENT 2027-01-01T05:59:00.000Z: OFI as of 2027-01-01T05:58:59.810Z is -190 ms from the TFI window end (limit 100 ms)
+2027-01-01 05:59:15,040 INFO 05:59:00 TFI=-0.5147  OFI=0.1364   mid=49146.86   PARTIAL [not aligned]
+2027-01-01 06:00:02,000 WARNING ALIGNMENT 2027-01-01T06:00:00.000Z: OFI as of 2027-01-01T05:59:59.708Z is -292 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:00:02,000 INFO 06:00:00 TFI=-0.0017  OFI=0.1124   mid=49163.18   PARTIAL [not aligned]
+2027-01-01 06:01:02,002 INFO 06:01:00 TFI=-0.1575  OFI=-0.0377  mid=49180.29  
+2027-01-01 06:01:57,463 WARNING [trades] connection #121 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 06:01:58,814 INFO [trades] connected (#122)
+2027-01-01 06:02:02,000 WARNING ALIGNMENT 2027-01-01T06:02:00.000Z: OFI as of 2027-01-01T06:01:59.209Z is -791 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:02:02,000 INFO 06:02:00 TFI=-0.0148  OFI=0.0282   mid=49218.83   PARTIAL [not aligned]
+2027-01-01 06:03:02,000 WARNING ALIGNMENT 2027-01-01T06:03:00.000Z: OFI as of 2027-01-01T06:02:59.634Z is -366 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:03:02,001 INFO 06:03:00 TFI=-0.1985  OFI=-0.0151  mid=49231.35   PARTIAL [not aligned]
+2027-01-01 06:04:02,000 WARNING ALIGNMENT 2027-01-01T06:04:00.000Z: OFI as of 2027-01-01T06:03:59.211Z is -789 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:04:02,000 INFO 06:04:00 TFI=-0.0627  OFI=-0.0014  mid=49229.18   PARTIAL [not aligned]
+2027-01-01 06:04:45,499 WARNING [trades] connection #122 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 06:04:46,770 INFO [trades] connected (#123)
+2027-01-01 06:05:02,000 WARNING ALIGNMENT 2027-01-01T06:05:00.000Z: OFI as of 2027-01-01T06:04:59.709Z is -291 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:05:02,000 INFO 06:05:00 TFI=-0.0336  OFI=-0.3719  mid=49226.19   PARTIAL [not aligned]
+2027-01-01 06:06:02,001 WARNING ALIGNMENT 2027-01-01T06:06:00.000Z: OFI as of 2027-01-01T06:05:59.809Z is -191 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:06:02,001 INFO 06:06:00 TFI=-1.0000  OFI=0.2899   mid=49194.32   PARTIAL [not aligned]
+2027-01-01 06:06:06,300 WARNING [trades] connection #123 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 06:06:07,654 INFO [trades] connected (#124)
+2027-01-01 06:07:02,000 WARNING ALIGNMENT 2027-01-01T06:07:00.000Z: OFI as of 2027-01-01T06:06:59.809Z is -191 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:07:02,001 INFO 06:07:00 TFI=1.0000   OFI=-0.3341  mid=49190.18   PARTIAL [not aligned]
+2027-01-01 06:08:02,000 WARNING ALIGNMENT 2027-01-01T06:08:00.000Z: OFI as of 2027-01-01T06:07:59.519Z is -481 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:08:02,000 INFO 06:08:00 TFI=-0.0043  OFI=0.2350   mid=49197.62   PARTIAL [not aligned]
+2027-01-01 06:08:10,246 WARNING [trades] connection #124 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 06:08:11,537 INFO [trades] connected (#125)
+2027-01-01 06:09:02,001 WARNING ALIGNMENT 2027-01-01T06:09:00.000Z: OFI as of 2027-01-01T06:08:59.314Z is -686 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:09:02,001 INFO 06:09:00 TFI=0.0081   OFI=-0.0170  mid=49192.60   PARTIAL [not aligned]
+2027-01-01 06:09:18,064 WARNING [trades] connection #125 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 06:09:19,467 INFO [trades] connected (#126)
+2027-01-01 06:10:02,000 INFO 06:10:00 TFI=0.8645   OFI=-0.6686  mid=49181.51  
+2027-01-01 06:11:02,002 WARNING ALIGNMENT 2027-01-01T06:11:00.000Z: OFI as of 2027-01-01T06:10:59.809Z is -191 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:11:02,002 INFO 06:11:00 TFI=0.0322   OFI=-0.5890  mid=49184.61   PARTIAL [not aligned]
+2027-01-01 06:11:58,057 WARNING [trades] connection #126 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 06:11:59,544 INFO [trades] connected (#127)
+2027-01-01 06:12:14,841 WARNING ALIGNMENT 2027-01-01T06:12:00.000Z: OFI as of 2027-01-01T06:11:59.709Z is -291 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:12:14,841 INFO 06:12:00 TFI=1.0000   OFI=-0.1553  mid=49188.33   PARTIAL [not aligned]
+2027-01-01 06:13:02,001 WARNING ALIGNMENT 2027-01-01T06:13:00.000Z: OFI as of 2027-01-01T06:12:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:13:02,001 INFO 06:13:00 TFI=-0.3955  OFI=0.2951   mid=49204.55   PARTIAL [not aligned]
+2027-01-01 06:14:02,001 WARNING ALIGNMENT 2027-01-01T06:14:00.000Z: OFI as of 2027-01-01T06:13:59.510Z is -490 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:14:02,001 INFO 06:14:00 TFI=-0.3382  OFI=-0.1931  mid=49197.76   PARTIAL [not aligned]
+2027-01-01 06:14:20,653 WARNING [trades] connection #127 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 06:14:22,113 INFO [trades] connected (#128)
+2027-01-01 06:15:02,001 INFO 06:15:00 TFI=0.2710   OFI=0.4701   mid=49188.41  
+2027-01-01 06:15:22,792 WARNING [trades] connection #128 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 06:15:24,338 INFO [trades] connected (#129)
+2027-01-01 06:16:02,000 WARNING ALIGNMENT 2027-01-01T06:16:00.000Z: OFI as of 2027-01-01T06:15:59.808Z is -192 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:16:02,000 INFO 06:16:00 TFI=0.8957   OFI=-0.3694  mid=49185.58   PARTIAL [not aligned]
+2027-01-01 06:17:02,000 WARNING ALIGNMENT 2027-01-01T06:17:00.000Z: OFI as of 2027-01-01T06:16:59.809Z is -191 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:17:02,000 INFO 06:17:00 TFI=0.8931   OFI=-0.4724  mid=49196.29   PARTIAL [not aligned]
+2027-01-01 06:18:02,001 WARNING ALIGNMENT 2027-01-01T06:18:00.000Z: OFI as of 2027-01-01T06:17:59.524Z is -476 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:18:02,001 INFO 06:18:00 TFI=0.8040   OFI=0.2534   mid=49213.54   PARTIAL [not aligned]
+2027-01-01 06:18:36,323 WARNING [trades] connection #129 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 06:18:37,522 INFO [trades] connected (#130)
+2027-01-01 06:19:02,000 WARNING ALIGNMENT 2027-01-01T06:19:00.000Z: OFI as of 2027-01-01T06:18:59.715Z is -285 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:19:02,000 INFO 06:19:00 TFI=0.9850   OFI=0.9639   mid=49218.49   PARTIAL [not aligned]
+2027-01-01 06:20:02,000 INFO 06:20:00 TFI=-0.8596  OFI=0.1029   mid=49248.30  
+2027-01-01 06:21:02,002 INFO 06:21:00 TFI=-0.2332  OFI=0.2057   mid=49238.21  
+2027-01-01 06:22:02,001 WARNING ALIGNMENT 2027-01-01T06:22:00.000Z: OFI as of 2027-01-01T06:21:59.407Z is -593 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:22:02,001 INFO 06:22:00 TFI=0.3767   OFI=-0.3985  mid=49243.42   PARTIAL [not aligned]
+2027-01-01 06:23:02,000 WARNING ALIGNMENT 2027-01-01T06:23:00.000Z: OFI as of 2027-01-01T06:22:59.708Z is -292 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:23:02,000 INFO 06:23:00 TFI=0.1932   OFI=-0.2118  mid=49254.45   PARTIAL [not aligned]
+2027-01-01 06:24:02,000 INFO 06:24:00 TFI=-0.3654  OFI=0.1363   mid=49257.80  
+2027-01-01 06:24:15,058 WARNING [trades] connection #130 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 06:24:16,288 INFO [trades] connected (#131)
+2027-01-01 06:25:02,000 INFO 06:25:00 TFI=0.4192   OFI=-0.1125  mid=49280.33  
+2027-01-01 06:26:02,001 WARNING ALIGNMENT 2027-01-01T06:26:00.000Z: OFI as of 2027-01-01T06:25:59.707Z is -293 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:26:02,002 INFO 06:26:00 TFI=-0.1472  OFI=-0.0891  mid=49333.21   PARTIAL [not aligned]
+2027-01-01 06:27:00,747 WARNING [trades] connection #131 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 06:27:02,026 INFO [trades] connected (#132)
+2027-01-01 06:27:17,049 WARNING ALIGNMENT 2027-01-01T06:27:00.000Z: OFI as of 2027-01-01T06:26:59.712Z is -288 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:27:17,049 INFO 06:27:00 TFI=-0.8053  OFI=0.1999   mid=49322.89   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 06:28:02,000 WARNING ALIGNMENT 2027-01-01T06:28:00.000Z: OFI as of 2027-01-01T06:27:59.809Z is -191 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:28:02,000 INFO 06:28:00 TFI=-0.1942  OFI=-0.3669  mid=49307.79   PARTIAL [not aligned]
+2027-01-01 06:28:14,900 WARNING [trades] connection #132 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 06:28:16,111 INFO [trades] connected (#133)
+2027-01-01 06:28:17,994 WARNING trade stream: 1 aggTrade(s) missing (ids 34777364..34777364)
+2027-01-01 06:28:18,440 INFO backfilled 1 missing trade(s) (ids 34777364..34777364) from REST
+2027-01-01 06:28:50,997 WARNING [trades] connection #133 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 06:28:52,499 INFO [trades] connected (#134)
+2027-01-01 06:29:02,000 INFO ofi_lag_ms over 240 rows (0 without a book time): min 49  p10 84  p50 186  mean 245.0  p90 491  p95 691  p99 1027  max 2393  | within tolerance (100 ms): 42.1%
+2027-01-01 06:29:02,000 INFO   histogram  0-20ms:0  20-40ms:0  40-60ms:1  60-80ms:16  80-100ms:84  100-200ms:59  200-1000ms:77  1000-ms:3
+2027-01-01 06:29:02,000 INFO   SYSTEMATIC: median lag 186 ms > 20 ms. In the median row, OFI describes the book 186 ms before the TFI window end; account for this before backtesting.
+2027-01-01 06:29:02,000 WARNING ALIGNMENT 2027-01-01T06:29:00.000Z: OFI as of 2027-01-01T06:28:59.423Z is -577 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:29:02,000 INFO 06:29:00 TFI=-0.9212  OFI=-0.2606  mid=49310.74   PARTIAL [not aligned]
+2027-01-01 06:30:02,001 WARNING ALIGNMENT 2027-01-01T06:30:00.000Z: OFI as of 2027-01-01T06:29:59.609Z is -391 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:30:02,001 INFO 06:30:00 TFI=-0.1500  OFI=-0.0285  mid=49341.90   PARTIAL [not aligned]
+2027-01-01 06:31:02,003 INFO 06:31:00 TFI=0.0883   OFI=0.2480   mid=49356.52  
+2027-01-01 06:32:02,001 INFO 06:32:00 TFI=0.4028   OFI=0.0579   mid=49386.60  
+2027-01-01 06:33:02,001 WARNING ALIGNMENT 2027-01-01T06:33:00.000Z: OFI as of 2027-01-01T06:32:59.415Z is -585 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:33:02,001 INFO 06:33:00 TFI=0.1753   OFI=0.3820   mid=49421.01   PARTIAL [not aligned]
+2027-01-01 06:34:02,000 WARNING ALIGNMENT 2027-01-01T06:34:00.000Z: OFI as of 2027-01-01T06:33:59.626Z is -374 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:34:02,000 INFO 06:34:00 TFI=-0.0039  OFI=0.2327   mid=49411.80   PARTIAL [not aligned]
+2027-01-01 06:35:02,002 INFO 06:35:00 TFI=-0.1299  OFI=0.0023   mid=49427.44  
+2027-01-01 06:36:02,001 WARNING ALIGNMENT 2027-01-01T06:36:00.000Z: OFI as of 2027-01-01T06:35:59.812Z is -188 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:36:02,001 INFO 06:36:00 TFI=-0.0779  OFI=0.2390   mid=49412.04   PARTIAL [not aligned]
+2027-01-01 06:37:02,000 INFO 06:37:00 TFI=0.6661   OFI=-0.0829  mid=49396.93  
+2027-01-01 06:38:02,001 INFO 06:38:00 TFI=-0.1029  OFI=0.2938   mid=49423.93  
+2027-01-01 06:39:02,001 WARNING ALIGNMENT 2027-01-01T06:39:00.000Z: OFI as of 2027-01-01T06:38:59.511Z is -489 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:39:02,001 INFO 06:39:00 TFI=-0.8877  OFI=0.3212   mid=49392.18   PARTIAL [not aligned]
+2027-01-01 06:40:02,000 WARNING ALIGNMENT 2027-01-01T06:40:00.000Z: OFI as of 2027-01-01T06:39:59.610Z is -390 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:40:02,000 INFO 06:40:00 TFI=0.0448   OFI=0.1822   mid=49398.27   PARTIAL [not aligned]
+2027-01-01 06:41:02,001 WARNING ALIGNMENT 2027-01-01T06:41:00.000Z: OFI as of 2027-01-01T06:40:59.711Z is -289 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:41:02,001 INFO 06:41:00 TFI=-0.0530  OFI=0.0404   mid=49392.76   PARTIAL [not aligned]
+2027-01-01 06:42:02,000 WARNING ALIGNMENT 2027-01-01T06:42:00.000Z: OFI as of 2027-01-01T06:41:59.813Z is -187 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:42:02,000 INFO 06:42:00 TFI=0.7889   OFI=-0.1896  mid=49409.33   PARTIAL [not aligned]
+2027-01-01 06:42:54,446 WARNING [trades] connection #134 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 06:42:55,934 INFO [trades] connected (#135)
+2027-01-01 06:43:02,001 INFO 06:43:00 TFI=-0.9064  OFI=-0.3469  mid=49401.85  
+2027-01-01 06:43:51,510 WARNING [trades] connection #135 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 06:43:52,745 INFO [trades] connected (#136)
+2027-01-01 06:44:17,051 INFO 06:44:00 TFI=-1.0000  OFI=0.5089   mid=49390.04   PARTIAL [trades incomplete]
+2027-01-01 06:44:25,748 WARNING [trades] connection #136 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 06:44:27,180 INFO [trades] connected (#137)
+2027-01-01 06:45:02,001 WARNING ALIGNMENT 2027-01-01T06:45:00.000Z: OFI as of 2027-01-01T06:44:59.539Z is -461 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:45:02,001 INFO 06:45:00 TFI=0.0000   OFI=-0.4597  mid=49381.60   PARTIAL [not aligned]
+2027-01-01 06:46:02,001 WARNING ALIGNMENT 2027-01-01T06:46:00.000Z: OFI as of 2027-01-01T06:45:59.608Z is -392 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:46:02,001 INFO 06:46:00 TFI=-0.1451  OFI=0.3067   mid=49382.71   PARTIAL [not aligned]
+2027-01-01 06:46:40,881 WARNING [trades] connection #137 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 06:46:42,072 INFO [trades] connected (#138)
+2027-01-01 06:47:02,001 WARNING ALIGNMENT 2027-01-01T06:47:00.000Z: OFI as of 2027-01-01T06:46:59.609Z is -391 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:47:02,001 INFO 06:47:00 TFI=0.8987   OFI=0.8474   mid=49376.32   PARTIAL [not aligned]
+2027-01-01 06:47:38,411 WARNING [trades] connection #138 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 06:47:39,819 INFO [trades] connected (#139)
+2027-01-01 06:47:41,629 WARNING trade stream: 5 aggTrade(s) missing (ids 34778182..34778186)
+2027-01-01 06:47:42,094 INFO backfilled 5 missing trade(s) (ids 34778182..34778186) from REST
+2027-01-01 06:48:02,000 WARNING ALIGNMENT 2027-01-01T06:48:00.000Z: OFI as of 2027-01-01T06:47:59.429Z is -571 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:48:02,000 INFO 06:48:00 TFI=0.7399   OFI=0.1098   mid=49375.57   PARTIAL [not aligned]
+2027-01-01 06:48:22,316 WARNING [trades] connection #139 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 06:48:23,713 INFO [trades] connected (#140)
+2027-01-01 06:48:36,855 WARNING trade stream: 4 aggTrade(s) missing (ids 34778196..34778199)
+2027-01-01 06:48:37,265 INFO backfilled 4 missing trade(s) (ids 34778196..34778199) from REST
+2027-01-01 06:49:02,001 INFO 06:49:00 TFI=-0.0525  OFI=0.5225   mid=49374.01  
+2027-01-01 06:50:02,000 WARNING ALIGNMENT 2027-01-01T06:50:00.000Z: OFI as of 2027-01-01T06:49:59.809Z is -191 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:50:02,000 INFO 06:50:00 TFI=-0.7122  OFI=0.0286   mid=49395.88   PARTIAL [not aligned]
+2027-01-01 06:51:02,001 INFO 06:51:00 TFI=0.3496   OFI=-0.5137  mid=49395.57  
+2027-01-01 06:51:02,506 WARNING [trades] connection #140 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 06:51:03,830 INFO [trades] connected (#141)
+2027-01-01 06:51:26,177 WARNING trade stream: 3 aggTrade(s) missing (ids 34778265..34778267)
+2027-01-01 06:51:26,614 INFO backfilled 3 missing trade(s) (ids 34778265..34778267) from REST
+2027-01-01 06:52:02,002 INFO 06:52:00 TFI=0.4121   OFI=-0.4028  mid=49402.45  
+2027-01-01 06:53:02,000 WARNING ALIGNMENT 2027-01-01T06:53:00.000Z: OFI as of 2027-01-01T06:52:59.811Z is -189 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:53:02,000 INFO 06:53:00 TFI=0.7045   OFI=-0.4156  mid=49398.82   PARTIAL [not aligned]
+2027-01-01 06:53:31,500 WARNING [trades] connection #141 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 06:53:33,016 INFO [trades] connected (#142)
+2027-01-01 06:54:02,000 INFO 06:54:00 TFI=0.0124   OFI=-0.2512  mid=49388.51  
+2027-01-01 06:54:30,516 WARNING [trades] connection #142 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 06:54:31,980 INFO [trades] connected (#143)
+2027-01-01 06:55:02,000 WARNING ALIGNMENT 2027-01-01T06:55:00.000Z: OFI as of 2027-01-01T06:54:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:55:02,000 INFO 06:55:00 TFI=0.9870   OFI=-0.4458  mid=49399.03   PARTIAL [not aligned]
+2027-01-01 06:56:02,001 WARNING ALIGNMENT 2027-01-01T06:56:00.000Z: OFI as of 2027-01-01T06:55:59.707Z is -293 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:56:02,001 INFO 06:56:00 TFI=-0.9806  OFI=-0.1821  mid=49375.64   PARTIAL [not aligned]
+2027-01-01 06:56:19,481 WARNING [trades] connection #143 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 06:56:20,704 INFO [trades] connected (#144)
+2027-01-01 06:57:02,000 INFO 06:57:00 TFI=0.8415   OFI=-0.2379  mid=49366.32  
+2027-01-01 06:57:52,640 WARNING [trades] connection #144 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 06:57:54,040 INFO [trades] connected (#145)
+2027-01-01 06:58:02,805 WARNING ALIGNMENT 2027-01-01T06:58:00.000Z: OFI as of 2027-01-01T06:57:59.708Z is -292 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:58:02,805 INFO 06:58:00 TFI=1.0000   OFI=-0.2704  mid=49405.08   PARTIAL [not aligned]
+2027-01-01 06:59:02,001 WARNING ALIGNMENT 2027-01-01T06:59:00.000Z: OFI as of 2027-01-01T06:58:59.710Z is -290 ms from the TFI window end (limit 100 ms)
+2027-01-01 06:59:02,001 INFO 06:59:00 TFI=-0.0255  OFI=-0.0652  mid=49399.61   PARTIAL [not aligned]
+2027-01-01 06:59:44,994 WARNING [trades] connection #145 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 06:59:46,368 INFO [trades] connected (#146)
+2027-01-01 07:00:02,000 WARNING ALIGNMENT 2027-01-01T07:00:00.000Z: OFI as of 2027-01-01T06:59:59.823Z is -177 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:00:02,000 INFO 07:00:00 TFI=-0.9003  OFI=-0.1738  mid=49389.57   PARTIAL [not aligned]
+2027-01-01 07:00:37,530 WARNING [trades] connection #146 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 07:00:38,761 INFO [trades] connected (#147)
+2027-01-01 07:01:02,000 WARNING ALIGNMENT 2027-01-01T07:01:00.000Z: OFI as of 2027-01-01T07:00:59.709Z is -291 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:01:02,000 INFO 07:01:00 TFI=-0.0362  OFI=0.3191   mid=49374.29   PARTIAL [not aligned]
+2027-01-01 07:02:02,000 WARNING ALIGNMENT 2027-01-01T07:02:00.000Z: OFI as of 2027-01-01T07:01:59.510Z is -490 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:02:02,000 INFO 07:02:00 TFI=0.3260   OFI=-0.2125  mid=49389.09   PARTIAL [not aligned]
+2027-01-01 07:03:02,000 WARNING ALIGNMENT 2027-01-01T07:03:00.000Z: OFI as of 2027-01-01T07:02:59.715Z is -285 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:03:02,000 INFO 07:03:00 TFI=-0.0731  OFI=-0.4762  mid=49382.07   PARTIAL [not aligned]
+2027-01-01 07:04:02,000 INFO 07:04:00 TFI=-0.0049  OFI=0.3973   mid=49380.74  
+2027-01-01 07:05:02,000 INFO 07:05:00 TFI=0.5020   OFI=0.2234   mid=49390.29  
+2027-01-01 07:06:02,000 WARNING ALIGNMENT 2027-01-01T07:06:00.000Z: OFI as of 2027-01-01T07:05:59.509Z is -491 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:06:02,000 INFO 07:06:00 TFI=-0.9118  OFI=0.2337   mid=49372.79   PARTIAL [not aligned]
+2027-01-01 07:06:18,947 WARNING [trades] connection #147 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 07:06:20,203 INFO [trades] connected (#148)
+2027-01-01 07:07:02,000 WARNING ALIGNMENT 2027-01-01T07:07:00.000Z: OFI as of 2027-01-01T07:06:59.811Z is -189 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:07:02,000 INFO 07:07:00 TFI=0.8927   OFI=0.1746   mid=49373.00   PARTIAL [not aligned]
+2027-01-01 07:08:02,002 WARNING ALIGNMENT 2027-01-01T07:08:00.000Z: OFI as of 2027-01-01T07:07:59.518Z is -482 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:08:02,002 INFO 07:08:00 TFI=-0.3540  OFI=0.2484   mid=49364.07   PARTIAL [not aligned]
+2027-01-01 07:08:09,845 WARNING [trades] connection #148 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 07:08:11,295 INFO [trades] connected (#149)
+2027-01-01 07:09:02,000 WARNING ALIGNMENT 2027-01-01T07:09:00.000Z: OFI as of 2027-01-01T07:08:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:09:02,000 INFO 07:09:00 TFI=-0.7900  OFI=0.7763   mid=49357.43   PARTIAL [not aligned]
+2027-01-01 07:09:32,729 WARNING [trades] connection #149 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 07:09:34,145 INFO [trades] connected (#150)
+2027-01-01 07:10:02,000 INFO 07:10:00 TFI=1.0000   OFI=-0.1560  mid=49357.61  
+2027-01-01 07:10:47,083 WARNING [trades] connection #150 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 07:10:48,417 INFO [trades] connected (#151)
+2027-01-01 07:11:02,001 INFO 07:11:00 TFI=0.9793   OFI=-0.5747  mid=49396.78  
+2027-01-01 07:11:58,443 WARNING [trades] connection #151 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 07:11:59,696 INFO [trades] connected (#152)
+2027-01-01 07:12:14,649 WARNING ALIGNMENT 2027-01-01T07:12:00.000Z: OFI as of 2027-01-01T07:11:59.607Z is -393 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:12:14,649 INFO 07:12:00 TFI=-0.9643  OFI=-0.2272  mid=49398.64   PARTIAL [not aligned]
+2027-01-01 07:12:47,508 WARNING [trades] connection #152 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 07:12:48,926 INFO [trades] connected (#153)
+2027-01-01 07:12:56,199 WARNING trade stream: 8 aggTrade(s) missing (ids 34778636..34778643)
+2027-01-01 07:12:56,653 INFO backfilled 8 missing trade(s) (ids 34778636..34778643) from REST
+2027-01-01 07:13:02,001 INFO 07:13:00 TFI=-0.3395  OFI=0.1019   mid=49382.95  
+2027-01-01 07:13:29,202 WARNING [trades] connection #153 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 07:13:30,677 INFO [trades] connected (#154)
+2027-01-01 07:14:03,679 WARNING [trades] connection #154 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 07:14:05,196 INFO [trades] connected (#155)
+2027-01-01 07:14:17,051 WARNING ALIGNMENT 2027-01-01T07:14:00.000Z: OFI as of 2027-01-01T07:13:59.820Z is -180 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:14:17,052 INFO 07:14:00 TFI=-        OFI=-0.0935  mid=49364.47   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 07:15:02,001 INFO 07:15:00 TFI=-0.9000  OFI=0.0710   mid=49361.57  
+2027-01-01 07:15:07,609 WARNING [trades] connection #155 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 07:15:09,076 INFO [trades] connected (#156)
+2027-01-01 07:15:11,134 WARNING trade stream: 7 aggTrade(s) missing (ids 34778647..34778653)
+2027-01-01 07:15:11,552 INFO backfilled 7 missing trade(s) (ids 34778647..34778653) from REST
+2027-01-01 07:15:55,934 WARNING [trades] connection #156 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 07:15:57,403 INFO [trades] connected (#157)
+2027-01-01 07:16:10,631 WARNING ALIGNMENT 2027-01-01T07:16:00.000Z: OFI as of 2027-01-01T07:15:59.707Z is -293 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:16:10,632 INFO 07:16:00 TFI=0.0274   OFI=-0.1577  mid=49369.73   PARTIAL [not aligned]
+2027-01-01 07:16:46,636 WARNING [trades] connection #157 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 07:16:48,163 INFO [trades] connected (#158)
+2027-01-01 07:17:07,417 WARNING ALIGNMENT 2027-01-01T07:17:00.000Z: OFI as of 2027-01-01T07:16:59.709Z is -291 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:17:07,418 INFO 07:17:00 TFI=-1.0000  OFI=0.4431   mid=49361.81   PARTIAL [not aligned]
+2027-01-01 07:18:02,000 WARNING ALIGNMENT 2027-01-01T07:18:00.000Z: OFI as of 2027-01-01T07:17:59.748Z is -252 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:18:02,000 INFO 07:18:00 TFI=0.7989   OFI=0.1371   mid=49369.01   PARTIAL [not aligned]
+2027-01-01 07:19:02,001 INFO 07:19:00 TFI=-0.9698  OFI=0.0696   mid=49326.07  
+2027-01-01 07:19:51,595 WARNING [trades] connection #158 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 07:19:53,159 INFO [trades] connected (#159)
+2027-01-01 07:20:02,000 INFO 07:20:00 TFI=0.1276   OFI=-0.2713  mid=49329.91  
+2027-01-01 07:20:49,987 WARNING [trades] connection #159 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 07:20:51,296 INFO [trades] connected (#160)
+2027-01-01 07:21:02,000 INFO 07:21:00 TFI=0.0163   OFI=-0.4421  mid=49330.04  
+2027-01-01 07:22:02,000 WARNING ALIGNMENT 2027-01-01T07:22:00.000Z: OFI as of 2027-01-01T07:21:59.821Z is -179 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:22:02,000 INFO 07:22:00 TFI=-0.3597  OFI=-0.9596  mid=49322.79   PARTIAL [not aligned]
+2027-01-01 07:22:50,331 WARNING [trades] connection #160 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 07:22:51,732 INFO [trades] connected (#161)
+2027-01-01 07:23:02,001 WARNING ALIGNMENT 2027-01-01T07:23:00.000Z: OFI as of 2027-01-01T07:22:59.828Z is -172 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:23:02,001 INFO 07:23:00 TFI=0.5643   OFI=0.3273   mid=49333.40   PARTIAL [not aligned]
+2027-01-01 07:23:30,655 WARNING [trades] connection #161 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 07:23:31,937 INFO [trades] connected (#162)
+2027-01-01 07:24:02,001 WARNING ALIGNMENT 2027-01-01T07:24:00.000Z: OFI as of 2027-01-01T07:23:59.812Z is -188 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:24:02,001 INFO 07:24:00 TFI=1.0000   OFI=-0.4203  mid=49343.58   PARTIAL [not aligned]
+2027-01-01 07:25:02,000 INFO 07:25:00 TFI=-1.0000  OFI=0.5828   mid=49322.79  
+2027-01-01 07:26:02,000 INFO 07:26:00 TFI=-0.1921  OFI=0.6091   mid=49325.87  
+2027-01-01 07:26:36,731 WARNING [trades] connection #162 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 07:26:38,284 INFO [trades] connected (#163)
+2027-01-01 07:27:04,206 WARNING ALIGNMENT 2027-01-01T07:27:00.000Z: OFI as of 2027-01-01T07:26:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:27:04,206 INFO 07:27:00 TFI=1.0000   OFI=0.1279   mid=49327.85   PARTIAL [not aligned]
+2027-01-01 07:27:51,630 WARNING [trades] connection #163 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 07:27:53,006 INFO [trades] connected (#164)
+2027-01-01 07:28:10,634 WARNING ALIGNMENT 2027-01-01T07:28:00.000Z: OFI as of 2027-01-01T07:27:59.409Z is -591 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:28:10,634 INFO 07:28:00 TFI=0.6573   OFI=0.2051   mid=49328.08   PARTIAL [not aligned]
+2027-01-01 07:29:02,000 INFO ofi_lag_ms over 300 rows (0 without a book time): min 49  p10 84  p50 187  mean 241.2  p90 490  p95 682  p99 951  max 2393  | within tolerance (100 ms): 41.7%
+2027-01-01 07:29:02,000 INFO   histogram  0-20ms:0  20-40ms:0  40-60ms:1  60-80ms:19  80-100ms:105  100-200ms:72  200-1000ms:100  1000-ms:3
+2027-01-01 07:29:02,000 INFO   SYSTEMATIC: median lag 187 ms > 20 ms. In the median row, OFI describes the book 187 ms before the TFI window end; account for this before backtesting.
+2027-01-01 07:29:02,000 INFO 07:29:00 TFI=0.6288   OFI=0.1056   mid=49333.08  
+2027-01-01 07:29:25,211 WARNING [trades] connection #164 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 07:29:26,512 INFO [trades] connected (#165)
+2027-01-01 07:29:42,005 WARNING trade stream: 8 aggTrade(s) missing (ids 34778902..34778909)
+2027-01-01 07:29:42,455 INFO backfilled 8 missing trade(s) (ids 34778902..34778909) from REST
+2027-01-01 07:30:02,000 INFO 07:30:00 TFI=0.5480   OFI=0.1839   mid=49320.29  
+2027-01-01 07:30:34,850 WARNING [trades] connection #165 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 07:30:36,180 INFO [trades] connected (#166)
+2027-01-01 07:31:02,074 WARNING trade stream: 3 aggTrade(s) missing (ids 34778927..34778929)
+2027-01-01 07:31:02,546 INFO backfilled 3 missing trade(s) (ids 34778927..34778929) from REST
+2027-01-01 07:31:02,602 INFO 07:31:00 TFI=0.1068   OFI=0.0637   mid=49326.93  
+2027-01-01 07:31:56,760 WARNING [trades] connection #166 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 07:31:58,140 INFO [trades] connected (#167)
+2027-01-01 07:32:17,045 WARNING ALIGNMENT 2027-01-01T07:32:00.000Z: OFI as of 2027-01-01T07:31:59.716Z is -284 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:32:17,045 INFO 07:32:00 TFI=0.4048   OFI=-0.0585  mid=49360.27   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 07:32:28,103 WARNING trade stream: 1 aggTrade(s) missing (ids 34778950..34778950)
+2027-01-01 07:32:28,525 WARNING backfilled ids 34778950..34778950, but 1 trade(s) came after their window was written (those rows stay tfi_complete=False; raise --backfill-wait)
+2027-01-01 07:33:02,000 INFO 07:33:00 TFI=-0.9617  OFI=0.5401   mid=49348.07  
+2027-01-01 07:34:02,000 WARNING ALIGNMENT 2027-01-01T07:34:00.000Z: OFI as of 2027-01-01T07:33:59.456Z is -544 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:34:02,000 INFO 07:34:00 TFI=-0.9350  OFI=0.7026   mid=49367.54   PARTIAL [not aligned]
+2027-01-01 07:34:56,216 WARNING [trades] connection #167 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 07:34:57,724 INFO [trades] connected (#168)
+2027-01-01 07:35:17,048 INFO 07:35:00 TFI=-0.6321  OFI=0.6512   mid=49375.06   PARTIAL [trades incomplete]
+2027-01-01 07:36:02,001 WARNING ALIGNMENT 2027-01-01T07:36:00.000Z: OFI as of 2027-01-01T07:35:59.810Z is -190 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:36:02,001 INFO 07:36:00 TFI=0.8646   OFI=0.5693   mid=49374.64   PARTIAL [not aligned]
+2027-01-01 07:37:02,001 WARNING ALIGNMENT 2027-01-01T07:37:00.000Z: OFI as of 2027-01-01T07:36:59.412Z is -588 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:37:02,001 INFO 07:37:00 TFI=0.6323   OFI=0.3619   mid=49355.69   PARTIAL [not aligned]
+2027-01-01 07:38:02,001 WARNING ALIGNMENT 2027-01-01T07:38:00.000Z: OFI as of 2027-01-01T07:37:59.725Z is -275 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:38:02,001 INFO 07:38:00 TFI=-0.4422  OFI=0.4247   mid=49336.57   PARTIAL [not aligned]
+2027-01-01 07:38:54,144 WARNING [trades] connection #168 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 07:38:55,359 INFO [trades] connected (#169)
+2027-01-01 07:39:14,431 WARNING ALIGNMENT 2027-01-01T07:39:00.000Z: OFI as of 2027-01-01T07:38:59.707Z is -293 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:39:14,431 INFO 07:39:00 TFI=1.0000   OFI=0.3077   mid=49373.62   PARTIAL [not aligned]
+2027-01-01 07:40:02,000 INFO 07:40:00 TFI=0.7524   OFI=-0.3777  mid=49378.49  
+2027-01-01 07:40:46,111 WARNING [trades] connection #169 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 07:40:47,682 INFO [trades] connected (#170)
+2027-01-01 07:41:17,053 WARNING ALIGNMENT 2027-01-01T07:41:00.000Z: OFI as of 2027-01-01T07:40:59.829Z is -171 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:41:17,053 INFO 07:41:00 TFI=-1.0000  OFI=0.5272   mid=49356.43   PARTIAL [trades incomplete] [not aligned]
+2027-01-01 07:41:20,684 WARNING [trades] connection #170 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 07:41:21,987 INFO [trades] connected (#171)
+2027-01-01 07:41:37,434 WARNING trade stream: 9 aggTrade(s) missing (ids 34779058..34779066)
+2027-01-01 07:41:37,908 INFO backfilled 9 missing trade(s) (ids 34779058..34779066) from REST
+2027-01-01 07:42:02,000 WARNING ALIGNMENT 2027-01-01T07:42:00.000Z: OFI as of 2027-01-01T07:41:59.808Z is -192 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:42:02,000 INFO 07:42:00 TFI=0.9746   OFI=-0.3307  mid=49367.10   PARTIAL [not aligned]
+2027-01-01 07:42:10,436 WARNING [trades] connection #171 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 07:42:11,734 INFO [trades] connected (#172)
+2027-01-01 07:43:02,000 INFO 07:43:00 TFI=0.0696   OFI=0.1624   mid=49373.19  
+2027-01-01 07:43:16,535 WARNING [trades] connection #172 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 07:43:17,854 INFO [trades] connected (#173)
+2027-01-01 07:44:02,001 WARNING ALIGNMENT 2027-01-01T07:44:00.000Z: OFI as of 2027-01-01T07:43:59.409Z is -591 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:44:02,001 INFO 07:44:00 TFI=-0.9752  OFI=0.1931   mid=49350.56   PARTIAL [not aligned]
+2027-01-01 07:45:02,000 INFO 07:45:00 TFI=0.9014   OFI=-0.1338  mid=49355.07  
+2027-01-01 07:45:25,534 WARNING [trades] connection #173 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 07:45:27,040 INFO [trades] connected (#174)
+2027-01-01 07:46:00,042 WARNING [trades] connection #174 dropped (TimeoutError: ); reconnecting in 0.9 s
+2027-01-01 07:46:01,261 INFO [trades] connected (#175)
+2027-01-01 07:46:17,050 INFO 07:46:00 TFI=-        OFI=-0.2820  mid=49356.06   PARTIAL [trades incomplete]
+2027-01-01 07:47:02,000 WARNING ALIGNMENT 2027-01-01T07:47:00.000Z: OFI as of 2027-01-01T07:46:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:47:02,001 INFO 07:47:00 TFI=0.6972   OFI=0.4027   mid=49363.79   PARTIAL [not aligned]
+2027-01-01 07:47:22,536 WARNING [trades] connection #175 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 07:47:23,893 INFO [trades] connected (#176)
+2027-01-01 07:48:02,000 WARNING ALIGNMENT 2027-01-01T07:48:00.000Z: OFI as of 2027-01-01T07:47:59.814Z is -186 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:48:02,000 INFO 07:48:00 TFI=-1.0000  OFI=0.4820   mid=49367.21   PARTIAL [not aligned]
+2027-01-01 07:49:02,000 INFO 07:49:00 TFI=0.9110   OFI=0.4073   mid=49380.01  
+2027-01-01 07:50:02,000 INFO 07:50:00 TFI=-0.2513  OFI=0.4500   mid=49387.49  
+2027-01-01 07:50:11,667 WARNING [trades] connection #176 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 07:50:12,878 INFO [trades] connected (#177)
+2027-01-01 07:50:45,879 WARNING [trades] connection #177 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 07:50:47,270 INFO [trades] connected (#178)
+2027-01-01 07:51:17,060 INFO 07:51:00 TFI=-        OFI=0.7332   mid=49378.54   PARTIAL [trades incomplete]
+2027-01-01 07:51:20,272 WARNING [trades] connection #178 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 07:51:21,839 INFO [trades] connected (#179)
+2027-01-01 07:51:27,115 WARNING trade stream: 10 aggTrade(s) missing (ids 34779162..34779171)
+2027-01-01 07:51:27,587 WARNING backfilled ids 34779162..34779171, but 10 trade(s) came after their window was written (those rows stay tfi_complete=False; raise --backfill-wait)
+2027-01-01 07:52:02,000 INFO 07:52:00 TFI=0.7506   OFI=0.6390   mid=49419.91  
+2027-01-01 07:52:44,091 WARNING [trades] connection #179 dropped (TimeoutError: ); reconnecting in 1.1 s
+2027-01-01 07:52:45,546 INFO [trades] connected (#180)
+2027-01-01 07:53:02,000 INFO 07:53:00 TFI=0.0109   OFI=-0.7578  mid=49412.69  
+2027-01-01 07:53:43,421 WARNING [trades] connection #180 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 07:53:44,789 INFO [trades] connected (#181)
+2027-01-01 07:53:44,918 WARNING trade stream: 3 aggTrade(s) missing (ids 34779239..34779241)
+2027-01-01 07:53:45,303 INFO backfilled 3 missing trade(s) (ids 34779239..34779241) from REST
+2027-01-01 07:54:02,000 WARNING ALIGNMENT 2027-01-01T07:54:00.000Z: OFI as of 2027-01-01T07:53:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:54:02,000 INFO 07:54:00 TFI=0.6037   OFI=-0.8718  mid=49446.82   PARTIAL [not aligned]
+2027-01-01 07:55:02,000 INFO 07:55:00 TFI=-0.7701  OFI=0.2324   mid=49462.01  
+2027-01-01 07:56:02,000 INFO 07:56:00 TFI=0.4003   OFI=0.5157   mid=49450.63  
+2027-01-01 07:57:02,001 INFO 07:57:00 TFI=-0.3332  OFI=0.4572   mid=49435.07  
+2027-01-01 07:57:46,694 WARNING [trades] connection #181 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 07:57:48,288 INFO [trades] connected (#182)
+2027-01-01 07:58:01,859 WARNING trade stream: 2 aggTrade(s) missing (ids 34779359..34779360)
+2027-01-01 07:58:02,340 INFO backfilled 2 missing trade(s) (ids 34779359..34779360) from REST
+2027-01-01 07:58:02,403 WARNING ALIGNMENT 2027-01-01T07:58:00.000Z: OFI as of 2027-01-01T07:57:59.812Z is -188 ms from the TFI window end (limit 100 ms)
+2027-01-01 07:58:02,403 INFO 07:58:00 TFI=-0.0028  OFI=0.6396   mid=49433.07   PARTIAL [not aligned]
+2027-01-01 07:58:34,861 WARNING [trades] connection #182 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 07:58:36,275 INFO [trades] connected (#183)
+2027-01-01 07:59:02,001 INFO 07:59:00 TFI=-1.0000  OFI=0.1195   mid=49423.02  
+2027-01-01 07:59:30,481 WARNING [trades] connection #183 dropped (TimeoutError: ); reconnecting in 0.8 s
+2027-01-01 07:59:31,700 INFO [trades] connected (#184)
+2027-01-01 08:00:02,000 INFO 08:00:00 TFI=-1.0000  OFI=0.4827   mid=49423.01  
+2027-01-01 08:01:02,000 WARNING ALIGNMENT 2027-01-01T08:01:00.000Z: OFI as of 2027-01-01T08:00:59.807Z is -193 ms from the TFI window end (limit 100 ms)
+2027-01-01 08:01:02,000 INFO 08:01:00 TFI=0.1144   OFI=-0.5537  mid=49425.07   PARTIAL [not aligned]
+2027-01-01 08:02:02,001 INFO 08:02:00 TFI=-0.3202  OFI=-0.7558  mid=49420.49  
+2027-01-01 08:03:02,001 INFO 08:03:00 TFI=0.2695   OFI=0.7134   mid=49423.11  
+2027-01-01 08:04:02,000 WARNING ALIGNMENT 2027-01-01T08:04:00.000Z: OFI as of 2027-01-01T08:03:59.810Z is -190 ms from the TFI window end (limit 100 ms)
+2027-01-01 08:04:02,000 INFO 08:04:00 TFI=-0.3607  OFI=0.5199   mid=49426.38   PARTIAL [not aligned]
+2027-01-01 08:05:02,000 WARNING ALIGNMENT 2027-01-01T08:05:00.000Z: OFI as of 2027-01-01T08:04:59.623Z is -377 ms from the TFI window end (limit 100 ms)
+2027-01-01 08:05:02,000 INFO 08:05:00 TFI=0.1898   OFI=0.2751   mid=49414.55   PARTIAL [not aligned]
+2027-01-01 08:06:02,001 WARNING ALIGNMENT 2027-01-01T08:06:00.000Z: OFI as of 2027-01-01T08:05:59.521Z is -479 ms from the TFI window end (limit 100 ms)
+2027-01-01 08:06:02,002 INFO 08:06:00 TFI=0.3051   OFI=0.6596   mid=49425.88   PARTIAL [not aligned]
+2027-01-01 08:06:06,782 WARNING [trades] connection #184 dropped (TimeoutError: ); reconnecting in 1.2 s
+2027-01-01 08:06:08,330 INFO [trades] connected (#185)
+2027-01-01 08:06:41,332 WARNING [trades] connection #185 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 08:06:42,669 INFO [trades] connected (#186)
+2027-01-01 08:06:53,808 WARNING trade stream: 4 aggTrade(s) missing (ids 34779570..34779573)
+2027-01-01 08:06:54,262 INFO backfilled 4 missing trade(s) (ids 34779570..34779573) from REST
+2027-01-01 08:07:02,000 WARNING ALIGNMENT 2027-01-01T08:07:00.000Z: OFI as of 2027-01-01T08:06:59.810Z is -190 ms from the TFI window end (limit 100 ms)
+2027-01-01 08:07:02,000 INFO 08:07:00 TFI=0.0871   OFI=0.2421   mid=49422.08   PARTIAL [not aligned]
+2027-01-01 08:08:02,000 WARNING ALIGNMENT 2027-01-01T08:08:00.000Z: OFI as of 2027-01-01T08:07:59.711Z is -289 ms from the TFI window end (limit 100 ms)
+2027-01-01 08:08:02,000 INFO 08:08:00 TFI=-0.7822  OFI=0.5947   mid=49389.71   PARTIAL [not aligned]
+2027-01-01 08:08:20,359 WARNING [trades] connection #186 dropped (TimeoutError: ); reconnecting in 1.0 s
+2027-01-01 08:08:21,733 INFO [trades] connected (#187)
+2027-01-01 08:08:23,798 WARNING trade stream: 13 aggTrade(s) missing (ids 34779622..34779634)
+2027-01-01 08:08:24,269 INFO backfilled 13 missing trade(s) (ids 34779622..34779634) from REST
+2027-01-01 08:08:46,002 INFO ofi_lag_ms over 339 rows (0 without a book time): min 49  p10 83  p50 186  mean 235.1  p90 490  p95 601  p99 923  max 2393  | within tolerance (100 ms): 42.8%
+2027-01-01 08:08:46,002 INFO   histogram  0-20ms:0  20-40ms:0  40-60ms:1  60-80ms:24  80-100ms:120  100-200ms:82  200-1000ms:109  1000-ms:3
+2027-01-01 08:08:46,002 INFO   SYSTEMATIC: median lag 186 ms > 20 ms. In the median row, OFI describes the book 186 ms before the TFI window end; account for this before backtesting.
+2027-01-01 08:08:46,002 INFO row checks (book_synced_at <= row, ofi_as_of <= row): 0 violation(s)
+2027-01-01 08:08:46,002 INFO stopped

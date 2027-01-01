@@ -1,0 +1,3 @@
+detected_at,first_missing_id,last_missing_id,missing_count,after_trade_time,before_trade_time,reason
+2027-01-01T07:32:28.526Z,34778950,34778950,1,2027-01-01T07:31:23.664Z,2027-01-01T07:32:28.046Z,backfilled_too_late (1 trades after their row was written)
+2027-01-01T07:51:27.587Z,34779162,34779171,10,2027-01-01T07:49:38.608Z,2027-01-01T07:51:27.057Z,backfilled_too_late (10 trades after their row was written)
